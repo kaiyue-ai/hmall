@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/cart-service/src/main/java/com/hmall/cart/mapper/CartMapper.java" value="a695dca4-6244-4818-8f72-7b86009c8536" />
+    <file url="file://$PROJECT_DIR$/item-service/src/main/java/com/hmall/item/mapper/ItemMapper.java" value="a695dca4-6244-4818-8f72-7b86009c8536" />
+    <file url="file://$PROJECT_DIR$/user-service/src/main/java/com/hmall/user/mapper/UserMapper.java" value="a695dca4-6244-4818-8f72-7b86009c8536" />
+  </component>
+</project>

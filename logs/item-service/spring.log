@@ -1,0 +1,949 @@
+14:21:41:254  INFO 115688 --- [main] com.hmall.item.ItemApplication           : The following 1 profile is active: "local"
+14:21:44:260  INFO 115688 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=6da106dc-b274-3dab-a255-fd2f65f6da05
+14:21:44:434  INFO 115688 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:21:44:436  INFO 115688 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springApplicationContextProvider' of type [io.seata.spring.boot.autoconfigure.provider.SpringApplicationContextProvider] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:21:44:438  INFO 115688 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:21:44:545  INFO 115688 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'failureHandler' of type [io.seata.tm.api.DefaultFailureHandlerImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:21:44:554  INFO 115688 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:21:44:557  INFO 115688 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:21:44:559  INFO 115688 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$562/0x000000084059c840] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:21:44:560  INFO 115688 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:21:44:570  INFO 115688 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springCloudAlibabaConfiguration' of type [io.seata.spring.boot.autoconfigure.properties.SpringCloudAlibabaConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:21:44:575  INFO 115688 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataProperties' of type [io.seata.spring.boot.autoconfigure.properties.SeataProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:21:44:580  INFO 115688 --- [main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
+14:21:44:769  INFO 115688 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+14:21:44:786  INFO 115688 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+14:21:45:009  INFO 115688 --- [main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
+14:21:45:267  INFO 115688 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+14:21:45:721  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 57b1b498-f57e-4897-b7ef-36cd427bc3e9
+14:21:45:722  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [57b1b498-f57e-4897-b7ef-36cd427bc3e9] RpcClient init label, labels = {module=naming, source=sdk}
+14:21:45:727  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [57b1b498-f57e-4897-b7ef-36cd427bc3e9] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:21:45:728  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [57b1b498-f57e-4897-b7ef-36cd427bc3e9] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:21:45:729  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [57b1b498-f57e-4897-b7ef-36cd427bc3e9] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:21:45:731  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [57b1b498-f57e-4897-b7ef-36cd427bc3e9] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:21:45:885  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [57b1b498-f57e-4897-b7ef-36cd427bc3e9] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774419705749_192.168.42.1_53599
+14:21:45:886  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [57b1b498-f57e-4897-b7ef-36cd427bc3e9] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:21:45:886  INFO 115688 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [57b1b498-f57e-4897-b7ef-36cd427bc3e9] Notify connected event to listeners.
+14:21:45:887  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [57b1b498-f57e-4897-b7ef-36cd427bc3e9] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$472/0x0000000840460440
+14:21:45:988  INFO 115688 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.42.130:8099
+14:21:46:546  INFO 115688 --- [nacos-grpc-client-executor-7] com.alibaba.nacos.common.remote.client   : [57b1b498-f57e-4897-b7ef-36cd427bc3e9] Receive server push request, request = NotifySubscriberRequest, requestId = 598
+14:21:46:558  INFO 115688 --- [nacos-grpc-client-executor-7] com.alibaba.nacos.common.remote.client   : [57b1b498-f57e-4897-b7ef-36cd427bc3e9] Ack server push request, request = NotifySubscriberRequest, requestId = 598
+14:21:52:082  INFO 115688 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:TMROLE,address:192.168.42.130:8099,msg:< RegisterTMRequest{applicationId='item-service', transactionServiceGroup='hmall'} >
+14:21:59:273  INFO 115688 --- [main] i.s.c.rpc.netty.TmNettyRemotingClient    : register TM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x0998ca0e, L:/192.168.42.1:53712 - R:/192.168.42.130:8099]
+14:21:59:300  INFO 115688 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 340 ms, version:1.5.2,role:TMROLE,channel:[id: 0x0998ca0e, L:/192.168.42.1:53712 - R:/192.168.42.130:8099]
+14:21:59:304  INFO 115688 --- [main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[item-service] txServiceGroup[hmall]
+14:21:59:360  INFO 115688 --- [main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
+14:21:59:363  INFO 115688 --- [main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
+14:21:59:401  INFO 115688 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+14:21:59:402  INFO 115688 --- [main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[item-service] txServiceGroup[hmall]
+14:21:59:404  INFO 115688 --- [main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
+14:21:59:412  INFO 115688 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:22:00:444  INFO 115688 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8083 (http)
+14:22:00:475  INFO 115688 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+14:22:00:476  INFO 115688 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+14:22:01:139  INFO 115688 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+14:22:01:139  INFO 115688 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 19837 ms
+14:22:01:718  INFO 115688 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+14:22:02:721  INFO 115688 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+14:22:03:294  INFO 115688 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.42.130:8099
+14:22:03:295  INFO 115688 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : RM will register :jdbc:mysql://192.168.42.130:3306/hm-item
+14:22:03:299  INFO 115688 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:RMROLE,address:192.168.42.130:8099,msg:< RegisterRMRequest{resourceIds='jdbc:mysql://192.168.42.130:3306/hm-item', applicationId='item-service', transactionServiceGroup='hmall'} >
+14:22:03:479  INFO 115688 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : register RM success. client version:1.5.2, server version:1.5.2,channel:[id: 0xc49ebd98, L:/192.168.42.1:53726 - R:/192.168.42.130:8099]
+14:22:03:480  INFO 115688 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 170 ms, version:1.5.2,role:RMROLE,channel:[id: 0xc49ebd98, L:/192.168.42.1:53726 - R:/192.168.42.130:8099]
+14:22:26:030  INFO 115688 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+14:22:32:852  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of b72637c8-985b-4f93-be4b-29385c2302f8
+14:22:32:854  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [b72637c8-985b-4f93-be4b-29385c2302f8] RpcClient init label, labels = {module=naming, source=sdk}
+14:22:32:855  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [b72637c8-985b-4f93-be4b-29385c2302f8] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:22:32:855  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [b72637c8-985b-4f93-be4b-29385c2302f8] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:22:32:855  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [b72637c8-985b-4f93-be4b-29385c2302f8] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:22:32:856  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [b72637c8-985b-4f93-be4b-29385c2302f8] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:22:32:989  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [b72637c8-985b-4f93-be4b-29385c2302f8] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774419752866_192.168.42.1_49172
+14:22:32:989  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [b72637c8-985b-4f93-be4b-29385c2302f8] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:22:32:989  INFO 115688 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [b72637c8-985b-4f93-be4b-29385c2302f8] Notify connected event to listeners.
+14:22:32:989  INFO 115688 --- [main] com.alibaba.nacos.common.remote.client   : [b72637c8-985b-4f93-be4b-29385c2302f8] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$472/0x0000000840460440
+14:22:33:039  INFO 115688 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8083 (http) with context path ''
+14:22:33:060  INFO 115688 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP item-service 192.168.42.1:8083 register finished
+14:22:33:626  INFO 115688 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [b72637c8-985b-4f93-be4b-29385c2302f8] Receive server push request, request = NotifySubscriberRequest, requestId = 602
+14:22:33:632  INFO 115688 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [b72637c8-985b-4f93-be4b-29385c2302f8] Ack server push request, request = NotifySubscriberRequest, requestId = 602
+14:22:37:242  INFO 115688 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+14:22:37:248  INFO 115688 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+14:22:37:281  INFO 115688 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+14:22:37:435  INFO 115688 --- [main] com.hmall.item.ItemApplication           : Started ItemApplication in 101.836 seconds (JVM running for 109.372)
+14:22:37:443  INFO 115688 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service.yaml, group=DEFAULT_GROUP
+14:22:37:445  INFO 115688 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service-local.yaml, group=DEFAULT_GROUP
+14:22:37:446  INFO 115688 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service, group=DEFAULT_GROUP
+14:24:06:602  WARN 115688 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+14:24:06:602  WARN 115688 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+14:24:06:602  WARN 115688 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+14:24:06:605  WARN 115688 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+14:25:37:049  INFO 176168 --- [main] com.hmall.item.ItemApplication           : The following 1 profile is active: "local"
+14:25:37:581 ERROR 176168 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 1 milliseconds, 134200 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@3c70ad7c[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@2da66a44, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@527fc8e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@61bfc9bf}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:25:39:417  INFO 176168 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=6da106dc-b274-3dab-a255-fd2f65f6da05
+14:25:39:597  INFO 176168 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:39:598  INFO 176168 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springApplicationContextProvider' of type [io.seata.spring.boot.autoconfigure.provider.SpringApplicationContextProvider] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:39:599  INFO 176168 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:39:696  INFO 176168 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'failureHandler' of type [io.seata.tm.api.DefaultFailureHandlerImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:39:704  INFO 176168 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:39:708  INFO 176168 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:39:709  INFO 176168 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$562/0x0000000840552840] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:39:710  INFO 176168 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:39:718  INFO 176168 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springCloudAlibabaConfiguration' of type [io.seata.spring.boot.autoconfigure.properties.SpringCloudAlibabaConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:39:725  INFO 176168 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataProperties' of type [io.seata.spring.boot.autoconfigure.properties.SeataProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:39:731  INFO 176168 --- [main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
+14:25:39:903  INFO 176168 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+14:25:39:916  INFO 176168 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+14:25:40:104  INFO 176168 --- [main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
+14:25:40:342  INFO 176168 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+14:25:40:707 ERROR 176168 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 13 milliseconds, 275300 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@422c4806[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@2da66a44, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@527fc8e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@61bfc9bf}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:25:40:709  INFO 176168 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [9bd868bd-a456-4d49-8845-6fecf5148042_config-0] Fail to connect server, after trying 1 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:25:40:897  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 0ffad18f-b4d3-4543-8fbb-058d09a7fcf1
+14:25:40:898  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [0ffad18f-b4d3-4543-8fbb-058d09a7fcf1] RpcClient init label, labels = {module=naming, source=sdk}
+14:25:40:903  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [0ffad18f-b4d3-4543-8fbb-058d09a7fcf1] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:25:40:903  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [0ffad18f-b4d3-4543-8fbb-058d09a7fcf1] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:25:40:905  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [0ffad18f-b4d3-4543-8fbb-058d09a7fcf1] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:25:40:907  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [0ffad18f-b4d3-4543-8fbb-058d09a7fcf1] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:25:43:313  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [0ffad18f-b4d3-4543-8fbb-058d09a7fcf1] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774419942793_192.168.42.1_59975
+14:25:43:316  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [0ffad18f-b4d3-4543-8fbb-058d09a7fcf1] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:25:43:316  INFO 176168 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [0ffad18f-b4d3-4543-8fbb-058d09a7fcf1] Notify connected event to listeners.
+14:25:43:316  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [0ffad18f-b4d3-4543-8fbb-058d09a7fcf1] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$472/0x0000000840460440
+14:25:43:329  INFO 176168 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [9bd868bd-a456-4d49-8845-6fecf5148042_config-0] Success to connect a server [192.168.42.130:8848], connectionId = 1774419942794_192.168.42.1_59971
+14:25:43:330  INFO 176168 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [9bd868bd-a456-4d49-8845-6fecf5148042_config-0] Notify connected event to listeners.
+14:25:43:462  INFO 176168 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.42.130:8099
+14:25:43:991  INFO 176168 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [0ffad18f-b4d3-4543-8fbb-058d09a7fcf1] Receive server push request, request = NotifySubscriberRequest, requestId = 604
+14:25:44:000  INFO 176168 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [0ffad18f-b4d3-4543-8fbb-058d09a7fcf1] Ack server push request, request = NotifySubscriberRequest, requestId = 604
+14:25:49:984  INFO 176168 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:TMROLE,address:192.168.42.130:8099,msg:< RegisterTMRequest{applicationId='item-service', transactionServiceGroup='hmall'} >
+14:25:55:998  INFO 137600 --- [main] com.hmall.item.ItemApplication           : The following 1 profile is active: "local"
+14:25:56:536 ERROR 137600 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 10 milliseconds, 918800 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@3c9421b0[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@2da66a44, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@527fc8e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@61bfc9bf}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:25:58:564  INFO 137600 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=6da106dc-b274-3dab-a255-fd2f65f6da05
+14:25:58:716  INFO 137600 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:58:717  INFO 137600 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springApplicationContextProvider' of type [io.seata.spring.boot.autoconfigure.provider.SpringApplicationContextProvider] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:58:718  INFO 137600 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:58:799  INFO 137600 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'failureHandler' of type [io.seata.tm.api.DefaultFailureHandlerImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:58:806  INFO 137600 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:58:809  INFO 137600 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:58:809  INFO 137600 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$562/0x0000000840552840] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:58:811  INFO 137600 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:58:816  INFO 137600 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springCloudAlibabaConfiguration' of type [io.seata.spring.boot.autoconfigure.properties.SpringCloudAlibabaConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:58:821  INFO 137600 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataProperties' of type [io.seata.spring.boot.autoconfigure.properties.SeataProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:25:58:824  INFO 137600 --- [main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
+14:25:58:960  INFO 137600 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+14:25:58:971  INFO 137600 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+14:25:59:104  INFO 137600 --- [main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
+14:25:59:257  INFO 137600 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+14:25:59:576  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of d2b9c157-3e5d-44b8-a7a3-e96f02e52f90
+14:25:59:576  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d2b9c157-3e5d-44b8-a7a3-e96f02e52f90] RpcClient init label, labels = {module=naming, source=sdk}
+14:25:59:581  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d2b9c157-3e5d-44b8-a7a3-e96f02e52f90] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:25:59:581  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d2b9c157-3e5d-44b8-a7a3-e96f02e52f90] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:25:59:582  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d2b9c157-3e5d-44b8-a7a3-e96f02e52f90] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:25:59:583  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d2b9c157-3e5d-44b8-a7a3-e96f02e52f90] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:25:59:661 ERROR 137600 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 13 milliseconds, 185400 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@55213057[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@2da66a44, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@527fc8e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@61bfc9bf}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:25:59:662  INFO 137600 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [86d7f5b0-5f87-46d4-af71-1d7e27e6627e_config-0] Fail to connect server, after trying 1 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:26:02:601 ERROR 137600 --- [main] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 14 milliseconds, 150200 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@7573c7b5[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@2da66a44, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@527fc8e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@61bfc9bf}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.start(RpcClient.java:390) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.remote.gprc.NamingGrpcClientProxy.start(NamingGrpcClientProxy.java:96) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.remote.gprc.NamingGrpcClientProxy.<init>(NamingGrpcClientProxy.java:89) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.remote.NamingClientProxyDelegate.<init>(NamingClientProxyDelegate.java:76) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.NacosNamingService.init(NacosNamingService.java:95) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.NacosNamingService.<init>(NacosNamingService.java:81) ~[nacos-client-2.0.4.jar:na]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490) ~[na:na]
+	at com.alibaba.nacos.api.naming.NamingFactory.createNamingService(NamingFactory.java:59) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.api.NacosFactory.createNamingService(NacosFactory.java:77) ~[nacos-client-2.0.4.jar:na]
+	at io.seata.discovery.registry.nacos.NacosRegistryServiceImpl.getNamingInstance(NacosRegistryServiceImpl.java:214) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.discovery.registry.nacos.NacosRegistryServiceImpl.lookup(NacosRegistryServiceImpl.java:173) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.core.rpc.netty.NettyClientChannelManager.getAvailServerList(NettyClientChannelManager.java:257) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.core.rpc.netty.NettyClientChannelManager.reconnect(NettyClientChannelManager.java:171) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.core.rpc.netty.TmNettyRemotingClient.init(TmNettyRemotingClient.java:198) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.tm.TMClient.init(TMClient.java:47) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.spring.annotation.GlobalTransactionScanner.initClient(GlobalTransactionScanner.java:220) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.spring.annotation.GlobalTransactionScanner.afterPropertiesSet(GlobalTransactionScanner.java:512) ~[seata-all-1.5.2.jar:1.5.2]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1863) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1800) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:620) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:213) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:258) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:764) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:567) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:731) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:408) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:307) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1303) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1292) ~[spring-boot-2.7.12.jar:2.7.12]
+	at com.hmall.item.ItemApplication.main(ItemApplication.java:12) ~[classes/:na]
+
+14:26:02:604  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d2b9c157-3e5d-44b8-a7a3-e96f02e52f90] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:26:02:895 ERROR 137600 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 13 milliseconds, 860300 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@5840c5b0[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@2da66a44, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@527fc8e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@61bfc9bf}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:26:02:896  INFO 137600 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [86d7f5b0-5f87-46d4-af71-1d7e27e6627e_config-0] Fail to connect server, after trying 2 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:26:03:202  INFO 176168 --- [main] i.s.c.rpc.netty.TmNettyRemotingClient    : register TM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x81666a75, L:/192.168.42.1:58826 - R:/192.168.42.130:8099]
+14:26:03:235  INFO 176168 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 248 ms, version:1.5.2,role:TMROLE,channel:[id: 0x81666a75, L:/192.168.42.1:58826 - R:/192.168.42.130:8099]
+14:26:03:237  INFO 176168 --- [main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[item-service] txServiceGroup[hmall]
+14:26:03:288  INFO 176168 --- [main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
+14:26:03:290  INFO 176168 --- [main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
+14:26:03:338  INFO 176168 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+14:26:03:339  INFO 176168 --- [main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[item-service] txServiceGroup[hmall]
+14:26:03:339  INFO 176168 --- [main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
+14:26:03:359  INFO 176168 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:26:04:467  INFO 176168 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+14:26:04:496  INFO 176168 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+14:26:04:497  INFO 176168 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+14:26:05:377  INFO 176168 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+14:26:05:377  INFO 176168 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 28300 ms
+14:26:05:656  INFO 137600 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [86d7f5b0-5f87-46d4-af71-1d7e27e6627e_config-0] Success to connect a server [192.168.42.130:8848], connectionId = 1774419965241_192.168.42.1_52976
+14:26:05:656  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d2b9c157-3e5d-44b8-a7a3-e96f02e52f90] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774419965247_192.168.42.1_52978
+14:26:05:659  INFO 137600 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [86d7f5b0-5f87-46d4-af71-1d7e27e6627e_config-0] Notify connected event to listeners.
+14:26:05:661  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d2b9c157-3e5d-44b8-a7a3-e96f02e52f90] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:26:05:661  INFO 137600 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [d2b9c157-3e5d-44b8-a7a3-e96f02e52f90] Notify connected event to listeners.
+14:26:05:662  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d2b9c157-3e5d-44b8-a7a3-e96f02e52f90] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$472/0x0000000840460440
+14:26:05:816  INFO 137600 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.42.130:8099
+14:26:06:230  INFO 176168 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+14:26:06:348  INFO 137600 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [d2b9c157-3e5d-44b8-a7a3-e96f02e52f90] Receive server push request, request = NotifySubscriberRequest, requestId = 606
+14:26:06:354  INFO 137600 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [d2b9c157-3e5d-44b8-a7a3-e96f02e52f90] Ack server push request, request = NotifySubscriberRequest, requestId = 606
+14:26:06:958  INFO 176168 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+14:26:07:470  INFO 176168 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.42.130:8099
+14:26:07:471  INFO 176168 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : RM will register :jdbc:mysql://192.168.42.130:3306/hm-item
+14:26:07:473  INFO 176168 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:RMROLE,address:192.168.42.130:8099,msg:< RegisterRMRequest{resourceIds='jdbc:mysql://192.168.42.130:3306/hm-item', applicationId='item-service', transactionServiceGroup='hmall'} >
+14:26:07:511  INFO 176168 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : register RM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x49273f1b, L:/192.168.42.1:52988 - R:/192.168.42.130:8099]
+14:26:07:512  INFO 176168 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 31 ms, version:1.5.2,role:RMROLE,channel:[id: 0x49273f1b, L:/192.168.42.1:52988 - R:/192.168.42.130:8099]
+14:26:16:649  INFO 137600 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:TMROLE,address:192.168.42.130:8099,msg:< RegisterTMRequest{applicationId='item-service', transactionServiceGroup='hmall'} >
+14:26:21:428  INFO 137600 --- [main] i.s.c.rpc.netty.TmNettyRemotingClient    : register TM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x7c12d2be, L:/192.168.42.1:58960 - R:/192.168.42.130:8099]
+14:26:21:448  INFO 137600 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 195 ms, version:1.5.2,role:TMROLE,channel:[id: 0x7c12d2be, L:/192.168.42.1:58960 - R:/192.168.42.130:8099]
+14:26:21:450  INFO 137600 --- [main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[item-service] txServiceGroup[hmall]
+14:26:21:481  INFO 137600 --- [main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
+14:26:21:483  INFO 137600 --- [main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
+14:26:21:508  INFO 137600 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+14:26:21:508  INFO 137600 --- [main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[item-service] txServiceGroup[hmall]
+14:26:21:509  INFO 137600 --- [main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
+14:26:21:515  INFO 137600 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:26:22:302  INFO 137600 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8083 (http)
+14:26:22:320  INFO 137600 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+14:26:22:320  INFO 137600 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+14:26:22:935  INFO 137600 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+14:26:22:935  INFO 137600 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 26909 ms
+14:26:23:373  INFO 137600 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+14:26:23:992  INFO 137600 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+14:26:24:431  INFO 137600 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.42.130:8099
+14:26:24:431  INFO 137600 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : RM will register :jdbc:mysql://192.168.42.130:3306/hm-item
+14:26:24:432  INFO 137600 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:RMROLE,address:192.168.42.130:8099,msg:< RegisterRMRequest{resourceIds='jdbc:mysql://192.168.42.130:3306/hm-item', applicationId='item-service', transactionServiceGroup='hmall'} >
+14:26:24:485  INFO 137600 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : register RM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x7ff5573b, L:/192.168.42.1:59087 - R:/192.168.42.130:8099]
+14:26:24:485  INFO 137600 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 34 ms, version:1.5.2,role:RMROLE,channel:[id: 0x7ff5573b, L:/192.168.42.1:59087 - R:/192.168.42.130:8099]
+14:26:31:886  INFO 176168 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+14:26:41:891  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of b8c49107-40f5-4719-a985-d0cb39be3c1b
+14:26:41:891  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [b8c49107-40f5-4719-a985-d0cb39be3c1b] RpcClient init label, labels = {module=naming, source=sdk}
+14:26:41:892  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [b8c49107-40f5-4719-a985-d0cb39be3c1b] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:26:41:892  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [b8c49107-40f5-4719-a985-d0cb39be3c1b] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:26:41:892  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [b8c49107-40f5-4719-a985-d0cb39be3c1b] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:26:41:893  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [b8c49107-40f5-4719-a985-d0cb39be3c1b] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:26:42:009  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [b8c49107-40f5-4719-a985-d0cb39be3c1b] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774420001901_192.168.42.1_61170
+14:26:42:009  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [b8c49107-40f5-4719-a985-d0cb39be3c1b] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:26:42:009  INFO 176168 --- [main] com.alibaba.nacos.common.remote.client   : [b8c49107-40f5-4719-a985-d0cb39be3c1b] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$472/0x0000000840460440
+14:26:42:009  INFO 176168 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [b8c49107-40f5-4719-a985-d0cb39be3c1b] Notify connected event to listeners.
+14:26:42:040  INFO 176168 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+14:26:42:052  INFO 176168 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP item-service 192.168.42.1:8081 register finished
+14:26:42:623  INFO 176168 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [b8c49107-40f5-4719-a985-d0cb39be3c1b] Receive server push request, request = NotifySubscriberRequest, requestId = 608
+14:26:42:626  INFO 176168 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [b8c49107-40f5-4719-a985-d0cb39be3c1b] Ack server push request, request = NotifySubscriberRequest, requestId = 608
+14:26:44:227  INFO 137600 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+14:26:45:854  INFO 176168 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+14:26:45:859  INFO 176168 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+14:26:45:900  INFO 176168 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+14:26:46:085  INFO 176168 --- [main] com.hmall.item.ItemApplication           : Started ItemApplication in 109.702 seconds (JVM running for 116.042)
+14:26:46:095  INFO 176168 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service.yaml, group=DEFAULT_GROUP
+14:26:46:097  INFO 176168 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service-local.yaml, group=DEFAULT_GROUP
+14:26:46:099  INFO 176168 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service, group=DEFAULT_GROUP
+14:26:49:136  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of d54ef3d0-c478-4a64-b730-cb175611e2ee
+14:26:49:137  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d54ef3d0-c478-4a64-b730-cb175611e2ee] RpcClient init label, labels = {module=naming, source=sdk}
+14:26:49:138  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d54ef3d0-c478-4a64-b730-cb175611e2ee] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:26:49:138  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d54ef3d0-c478-4a64-b730-cb175611e2ee] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:26:49:138  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d54ef3d0-c478-4a64-b730-cb175611e2ee] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:26:49:138  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d54ef3d0-c478-4a64-b730-cb175611e2ee] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:26:49:259  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d54ef3d0-c478-4a64-b730-cb175611e2ee] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774420009144_192.168.42.1_61195
+14:26:49:259  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d54ef3d0-c478-4a64-b730-cb175611e2ee] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:26:49:259  INFO 137600 --- [main] com.alibaba.nacos.common.remote.client   : [d54ef3d0-c478-4a64-b730-cb175611e2ee] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$472/0x0000000840460440
+14:26:49:259  INFO 137600 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [d54ef3d0-c478-4a64-b730-cb175611e2ee] Notify connected event to listeners.
+14:26:49:290  INFO 137600 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8083 (http) with context path ''
+14:26:49:302  INFO 137600 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP item-service 192.168.42.1:8083 register finished
+14:26:49:775  INFO 176168 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [b8c49107-40f5-4719-a985-d0cb39be3c1b] Receive server push request, request = NotifySubscriberRequest, requestId = 610
+14:26:49:775  INFO 137600 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [d54ef3d0-c478-4a64-b730-cb175611e2ee] Receive server push request, request = NotifySubscriberRequest, requestId = 611
+14:26:49:782  INFO 137600 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [d54ef3d0-c478-4a64-b730-cb175611e2ee] Ack server push request, request = NotifySubscriberRequest, requestId = 611
+14:26:49:784  INFO 176168 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [b8c49107-40f5-4719-a985-d0cb39be3c1b] Ack server push request, request = NotifySubscriberRequest, requestId = 610
+14:26:57:451  INFO 137600 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+14:26:57:458  INFO 137600 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+14:26:57:525  INFO 137600 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+14:26:57:860  INFO 137600 --- [main] com.hmall.item.ItemApplication           : Started ItemApplication in 109.91 seconds (JVM running for 116.565)
+14:26:57:875  INFO 137600 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service.yaml, group=DEFAULT_GROUP
+14:26:57:879  INFO 137600 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service-local.yaml, group=DEFAULT_GROUP
+14:26:57:881  INFO 137600 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service, group=DEFAULT_GROUP
+14:32:01:900  INFO 137600 --- [http-nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+14:32:01:901  INFO 137600 --- [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+14:32:01:905  INFO 137600 --- [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+14:32:02:564 DEBUG 137600 --- [http-nio-8083-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
+14:32:02:611 DEBUG 137600 --- [http-nio-8083-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 40305713537(Long)
+14:32:02:682 DEBUG 137600 --- [http-nio-8083-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
+14:32:42:310 DEBUG 137600 --- [http-nio-8083-exec-2] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) AS total FROM item WHERE (status = ?)
+14:32:42:311 DEBUG 137600 --- [http-nio-8083-exec-2] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
+14:32:42:545 DEBUG 137600 --- [http-nio-8083-exec-2] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
+14:32:42:562 DEBUG 137600 --- [http-nio-8083-exec-2] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
+14:32:42:562 DEBUG 137600 --- [http-nio-8083-exec-2] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
+14:32:42:619 DEBUG 137600 --- [http-nio-8083-exec-2] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
+14:32:48:176  INFO 176168 --- [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+14:32:48:178  INFO 176168 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+14:32:48:183  INFO 176168 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+14:32:48:897 DEBUG 176168 --- [http-nio-8081-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? , ? )
+14:32:48:960 DEBUG 176168 --- [http-nio-8081-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 40305713537(Long), 3072507(Long)
+14:32:49:031 DEBUG 176168 --- [http-nio-8081-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 2
+14:32:58:739 DEBUG 176168 --- [http-nio-8081-exec-2] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
+14:32:58:850 DEBUG 176168 --- [http-nio-8081-exec-2] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 3072507(Long)
+14:32:58:857 DEBUG 176168 --- [http-nio-8081-exec-2] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
+14:33:00:437 DEBUG 137600 --- [http-nio-8083-exec-3] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
+14:33:00:630 DEBUG 137600 --- [http-nio-8083-exec-3] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 3072507(Long)
+14:33:01:710  INFO 137600 --- [rpcDispatch_RMROLE_1_1_64] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.42.130:8099:36789611337236503,branchId=36789611337236510,branchType=AT,resourceId=jdbc:mysql://192.168.42.130:3306/hm-item,applicationData={"autoCommit":false}
+14:33:01:715  INFO 137600 --- [rpcDispatch_RMROLE_1_1_64] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.42.130:8099:36789611337236503 36789611337236510 jdbc:mysql://192.168.42.130:3306/hm-item {"autoCommit":false}
+14:33:01:717  INFO 137600 --- [rpcDispatch_RMROLE_1_1_64] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
+14:33:06:403 DEBUG 176168 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
+14:33:06:404 DEBUG 176168 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 3072507(Long)
+14:33:06:411 DEBUG 176168 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
+14:33:06:462 DEBUG 137600 --- [http-nio-8083-exec-5] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
+14:33:06:463 DEBUG 137600 --- [http-nio-8083-exec-5] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 3072507(Long)
+14:33:06:633  INFO 137600 --- [rpcDispatch_RMROLE_1_2_64] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.42.130:8099:36789611337236515,branchId=36789611337236517,branchType=AT,resourceId=jdbc:mysql://192.168.42.130:3306/hm-item,applicationData={"autoCommit":false}
+14:33:06:633  INFO 137600 --- [rpcDispatch_RMROLE_1_2_64] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.42.130:8099:36789611337236515 36789611337236517 jdbc:mysql://192.168.42.130:3306/hm-item {"autoCommit":false}
+14:33:06:633  INFO 137600 --- [rpcDispatch_RMROLE_1_2_64] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
+14:42:47:677 DEBUG 137600 --- [http-nio-8083-exec-8] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
+14:42:47:679 DEBUG 137600 --- [http-nio-8083-exec-8] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 40305713537(Long)
+14:42:47:681 DEBUG 137600 --- [http-nio-8083-exec-8] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
+14:42:57:896 DEBUG 176168 --- [http-nio-8081-exec-6] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) AS total FROM item WHERE (status = ?)
+14:42:57:897 DEBUG 176168 --- [http-nio-8081-exec-6] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
+14:42:57:930 DEBUG 176168 --- [http-nio-8081-exec-6] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
+14:42:57:942 DEBUG 176168 --- [http-nio-8081-exec-6] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
+14:42:57:943 DEBUG 176168 --- [http-nio-8081-exec-6] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
+14:42:57:959 DEBUG 176168 --- [http-nio-8081-exec-6] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
+14:43:18:509 DEBUG 137600 --- [http-nio-8083-exec-9] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
+14:43:18:519 DEBUG 137600 --- [http-nio-8083-exec-9] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 3072507(Long)
+14:43:18:522 DEBUG 137600 --- [http-nio-8083-exec-9] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
+14:43:19:051 DEBUG 176168 --- [http-nio-8081-exec-7] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
+14:43:19:090 DEBUG 176168 --- [http-nio-8081-exec-7] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 3072507(Long)
+14:43:19:611  INFO 176168 --- [rpcDispatch_RMROLE_1_1_64] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.42.130:8099:36789611337236522,branchId=36789611337236525,branchType=AT,resourceId=jdbc:mysql://192.168.42.130:3306/hm-item,applicationData={"autoCommit":false}
+14:43:19:615  INFO 176168 --- [rpcDispatch_RMROLE_1_1_64] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.42.130:8099:36789611337236522 36789611337236525 jdbc:mysql://192.168.42.130:3306/hm-item {"autoCommit":false}
+14:43:19:616  INFO 176168 --- [rpcDispatch_RMROLE_1_1_64] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
+14:43:59:885 DEBUG 137600 --- [http-nio-8083-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
+14:43:59:886 DEBUG 137600 --- [http-nio-8083-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 3072507(Long)
+14:43:59:890 DEBUG 137600 --- [http-nio-8083-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
+14:43:59:979 DEBUG 176168 --- [http-nio-8081-exec-9] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
+14:43:59:980 DEBUG 176168 --- [http-nio-8081-exec-9] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 3072507(Long)
+14:44:00:614  INFO 176168 --- [rpcDispatch_RMROLE_1_2_64] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.42.130:8099:36789611337236530,branchId=36789611337236533,branchType=AT,resourceId=jdbc:mysql://192.168.42.130:3306/hm-item,applicationData={"autoCommit":false}
+14:44:00:615  INFO 176168 --- [rpcDispatch_RMROLE_1_2_64] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.42.130:8099:36789611337236530 36789611337236533 jdbc:mysql://192.168.42.130:3306/hm-item {"autoCommit":false}
+14:44:00:615  INFO 176168 --- [rpcDispatch_RMROLE_1_2_64] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
+14:50:50:467 DEBUG 176168 --- [http-nio-8081-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
+14:50:50:467 DEBUG 176168 --- [http-nio-8081-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 40305713537(Long)
+14:50:50:469 DEBUG 176168 --- [http-nio-8081-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
+14:51:08:807 DEBUG 137600 --- [http-nio-8083-exec-3] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) AS total FROM item WHERE (status = ?)
+14:51:08:809 DEBUG 137600 --- [http-nio-8083-exec-3] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
+14:51:08:856 DEBUG 137600 --- [http-nio-8083-exec-3] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
+14:51:08:862 DEBUG 137600 --- [http-nio-8083-exec-3] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
+14:51:08:863 DEBUG 137600 --- [http-nio-8083-exec-3] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
+14:51:08:874 DEBUG 137600 --- [http-nio-8083-exec-3] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
+14:51:36:393 DEBUG 137600 --- [http-nio-8083-exec-4] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? , ? )
+14:51:36:395 DEBUG 137600 --- [http-nio-8083-exec-4] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 40305713537(Long), 5706773(Long)
+14:51:36:397 DEBUG 137600 --- [http-nio-8083-exec-4] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 2
+14:52:28:451 DEBUG 137600 --- [http-nio-8083-exec-6] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
+14:52:28:452 DEBUG 137600 --- [http-nio-8083-exec-6] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 5706773(Long)
+14:52:28:454 DEBUG 137600 --- [http-nio-8083-exec-6] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
+14:52:29:103 DEBUG 176168 --- [http-nio-8081-exec-3] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
+14:52:29:104 DEBUG 176168 --- [http-nio-8081-exec-3] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 5706773(Long)
+14:52:29:629  INFO 176168 --- [rpcDispatch_RMROLE_1_3_64] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.42.130:8099:36789611337236538,branchId=36789611337236543,branchType=AT,resourceId=jdbc:mysql://192.168.42.130:3306/hm-item,applicationData={"autoCommit":false}
+14:52:29:631  INFO 176168 --- [rpcDispatch_RMROLE_1_3_64] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.42.130:8099:36789611337236538 36789611337236543 jdbc:mysql://192.168.42.130:3306/hm-item {"autoCommit":false}
+14:52:29:631  INFO 176168 --- [rpcDispatch_RMROLE_1_3_64] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
+14:53:55:299  WARN 176168 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+14:53:55:299  WARN 176168 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+14:53:55:299  WARN 176168 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+14:53:55:300  WARN 176168 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+14:53:55:310  WARN 137600 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+14:53:55:310  WARN 137600 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+14:53:55:310  WARN 137600 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+14:53:55:311  WARN 137600 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+14:54:01:530  INFO 176168 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+14:54:01:543  INFO 176168 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+14:54:01:599  INFO 137600 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+14:54:01:626  INFO 137600 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+14:54:01:886  INFO 176168 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+14:54:01:887  INFO 176168 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@6c5b3aee[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+14:54:01:887  INFO 176168 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1774420001901_192.168.42.1_61170
+14:54:01:888  INFO 176168 --- [SpringContextShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@32eb9b1e[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 338]
+14:54:01:905  INFO 176168 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+14:54:01:962  INFO 137600 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+14:54:01:963  INFO 137600 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@6564ccd8[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+14:54:01:964  INFO 137600 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1774420009144_192.168.42.1_61195
+14:54:01:965  INFO 137600 --- [SpringContextShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@1a38898[Running, pool size = 3, active threads = 0, queued tasks = 0, completed tasks = 337]
+14:54:01:980  INFO 137600 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+14:54:01:981  INFO 176168 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+14:54:01:987  INFO 176168 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0x81666a75, L:/192.168.42.1:58826 ! R:/192.168.42.130:8099]
+14:54:01:987  INFO 176168 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0x81666a75, L:/192.168.42.1:58826 ! R:/192.168.42.130:8099]
+14:54:01:988  INFO 176168 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0x81666a75, L:/192.168.42.1:58826 ! R:/192.168.42.130:8099]
+14:54:01:989  INFO 176168 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0x81666a75, L:/192.168.42.1:58826 ! R:/192.168.42.130:8099]
+14:54:01:990  INFO 176168 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x81666a75, L:/192.168.42.1:58826 ! R:/192.168.42.130:8099]) will closed
+14:54:01:990  INFO 176168 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x81666a75, L:/192.168.42.1:58826 ! R:/192.168.42.130:8099]) will closed
+14:54:02:006  INFO 176168 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0x49273f1b, L:/192.168.42.1:52988 ! R:/192.168.42.130:8099]
+14:54:02:006  INFO 176168 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0x49273f1b, L:/192.168.42.1:52988 ! R:/192.168.42.130:8099]
+14:54:02:007  INFO 176168 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0x49273f1b, L:/192.168.42.1:52988 ! R:/192.168.42.130:8099]
+14:54:02:009  INFO 176168 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0x49273f1b, L:/192.168.42.1:52988 ! R:/192.168.42.130:8099]
+14:54:02:009  INFO 176168 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x49273f1b, L:/192.168.42.1:52988 ! R:/192.168.42.130:8099]) will closed
+14:54:02:009  INFO 176168 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x49273f1b, L:/192.168.42.1:52988 ! R:/192.168.42.130:8099]) will closed
+14:54:02:062  INFO 137600 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+14:54:02:069  INFO 137600 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0x7c12d2be, L:/192.168.42.1:58960 ! R:/192.168.42.130:8099]
+14:54:02:070  INFO 137600 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0x7c12d2be, L:/192.168.42.1:58960 ! R:/192.168.42.130:8099]
+14:54:02:070  INFO 137600 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0x7c12d2be, L:/192.168.42.1:58960 ! R:/192.168.42.130:8099]
+14:54:02:072  INFO 137600 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0x7c12d2be, L:/192.168.42.1:58960 ! R:/192.168.42.130:8099]
+14:54:02:074  INFO 137600 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x7c12d2be, L:/192.168.42.1:58960 ! R:/192.168.42.130:8099]) will closed
+14:54:02:074  INFO 137600 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x7c12d2be, L:/192.168.42.1:58960 ! R:/192.168.42.130:8099]) will closed
+14:54:02:088  INFO 137600 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0x7ff5573b, L:/192.168.42.1:59087 ! R:/192.168.42.130:8099]
+14:54:02:089  INFO 137600 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0x7ff5573b, L:/192.168.42.1:59087 ! R:/192.168.42.130:8099]
+14:54:02:089  INFO 137600 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0x7ff5573b, L:/192.168.42.1:59087 ! R:/192.168.42.130:8099]
+14:54:02:090  INFO 137600 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0x7ff5573b, L:/192.168.42.1:59087 ! R:/192.168.42.130:8099]
+14:54:02:091  INFO 137600 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x7ff5573b, L:/192.168.42.1:59087 ! R:/192.168.42.130:8099]) will closed
+14:54:02:091  INFO 137600 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x7ff5573b, L:/192.168.42.1:59087 ! R:/192.168.42.130:8099]) will closed
+14:57:19:195  INFO 182404 --- [main] com.hmall.item.ItemApplication           : The following 1 profile is active: "local"
+14:57:19:560 ERROR 182404 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 4 milliseconds, 551600 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@175779f8[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@47c40b56, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@4b039c6d, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@7f5b9db}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:57:22:695 ERROR 182404 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 10 milliseconds, 357600 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@4f07e1a2[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@47c40b56, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@4b039c6d, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@7f5b9db}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:57:22:697  INFO 182404 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [84f15444-cfed-41d4-8bb8-dcd7e3932948_config-0] Fail to connect server, after trying 1 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:57:23:301  INFO 182404 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=6da106dc-b274-3dab-a255-fd2f65f6da05
+14:57:23:448  INFO 182404 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:57:23:449  INFO 182404 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springApplicationContextProvider' of type [io.seata.spring.boot.autoconfigure.provider.SpringApplicationContextProvider] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:57:23:450  INFO 182404 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:57:23:533  INFO 182404 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'failureHandler' of type [io.seata.tm.api.DefaultFailureHandlerImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:57:23:540  INFO 182404 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:57:23:543  INFO 182404 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:57:23:544  INFO 182404 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$562/0x0000000840553440] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:57:23:545  INFO 182404 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:57:23:556  INFO 182404 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springCloudAlibabaConfiguration' of type [io.seata.spring.boot.autoconfigure.properties.SpringCloudAlibabaConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:57:23:562  INFO 182404 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataProperties' of type [io.seata.spring.boot.autoconfigure.properties.SeataProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:57:23:568  INFO 182404 --- [main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
+14:57:23:741  INFO 182404 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+14:57:23:757  INFO 182404 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+14:57:23:940  INFO 182404 --- [main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
+14:57:24:145  INFO 182404 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+14:57:24:515  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 5695b4c3-e5b4-49a2-9e62-4bbe37a97add
+14:57:24:516  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [5695b4c3-e5b4-49a2-9e62-4bbe37a97add] RpcClient init label, labels = {module=naming, source=sdk}
+14:57:24:521  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [5695b4c3-e5b4-49a2-9e62-4bbe37a97add] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:57:24:521  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [5695b4c3-e5b4-49a2-9e62-4bbe37a97add] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:57:24:522  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [5695b4c3-e5b4-49a2-9e62-4bbe37a97add] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:57:24:523  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [5695b4c3-e5b4-49a2-9e62-4bbe37a97add] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:57:25:203  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [5695b4c3-e5b4-49a2-9e62-4bbe37a97add] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774421844800_192.168.42.1_53388
+14:57:25:204  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [5695b4c3-e5b4-49a2-9e62-4bbe37a97add] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:57:25:205  INFO 182404 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [5695b4c3-e5b4-49a2-9e62-4bbe37a97add] Notify connected event to listeners.
+14:57:25:205  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [5695b4c3-e5b4-49a2-9e62-4bbe37a97add] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$472/0x0000000840460440
+14:57:25:219  INFO 182404 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [84f15444-cfed-41d4-8bb8-dcd7e3932948_config-0] Success to connect a server [192.168.42.130:8848], connectionId = 1774421844801_192.168.42.1_53387
+14:57:25:219  INFO 182404 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [84f15444-cfed-41d4-8bb8-dcd7e3932948_config-0] Notify connected event to listeners.
+14:57:25:320  INFO 182404 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.42.130:8099
+14:57:25:817  INFO 182404 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [5695b4c3-e5b4-49a2-9e62-4bbe37a97add] Receive server push request, request = NotifySubscriberRequest, requestId = 647
+14:57:25:825  INFO 182404 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [5695b4c3-e5b4-49a2-9e62-4bbe37a97add] Ack server push request, request = NotifySubscriberRequest, requestId = 647
+14:57:32:287  INFO 182404 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:TMROLE,address:192.168.42.130:8099,msg:< RegisterTMRequest{applicationId='item-service', transactionServiceGroup='hmall'} >
+14:57:40:048  INFO 182404 --- [main] i.s.c.rpc.netty.TmNettyRemotingClient    : register TM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x5f038c58, L:/192.168.42.1:50513 - R:/192.168.42.130:8099]
+14:57:40:061  INFO 182404 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 159 ms, version:1.5.2,role:TMROLE,channel:[id: 0x5f038c58, L:/192.168.42.1:50513 - R:/192.168.42.130:8099]
+14:57:40:064  INFO 182404 --- [main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[item-service] txServiceGroup[hmall]
+14:57:40:087  INFO 182404 --- [main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
+14:57:40:089  INFO 182404 --- [main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
+14:57:40:109  INFO 182404 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+14:57:40:109  INFO 182404 --- [main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[item-service] txServiceGroup[hmall]
+14:57:40:109  INFO 182404 --- [main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
+14:57:40:116  INFO 182404 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:57:41:145  INFO 182404 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8083 (http)
+14:57:41:176  INFO 182404 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+14:57:41:177  INFO 182404 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+14:57:41:970  INFO 182404 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+14:57:41:971  INFO 182404 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 22704 ms
+14:57:42:840  INFO 182404 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+14:57:43:927  INFO 182404 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+14:57:44:631  INFO 182404 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.42.130:8099
+14:57:44:632  INFO 182404 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : RM will register :jdbc:mysql://192.168.42.130:3306/hm-item
+14:57:44:636  INFO 182404 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:RMROLE,address:192.168.42.130:8099,msg:< RegisterRMRequest{resourceIds='jdbc:mysql://192.168.42.130:3306/hm-item', applicationId='item-service', transactionServiceGroup='hmall'} >
+14:57:44:680  INFO 182404 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : register RM success. client version:1.5.2, server version:1.5.2,channel:[id: 0xd10c8f86, L:/192.168.42.1:64337 - R:/192.168.42.130:8099]
+14:57:44:681  INFO 182404 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 35 ms, version:1.5.2,role:RMROLE,channel:[id: 0xd10c8f86, L:/192.168.42.1:64337 - R:/192.168.42.130:8099]
+14:58:14:416  INFO 182404 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+14:58:48:102  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 5740ad65-4cc4-48c5-b7c6-f19c96fe7119
+14:58:48:102  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [5740ad65-4cc4-48c5-b7c6-f19c96fe7119] RpcClient init label, labels = {module=naming, source=sdk}
+14:58:48:103  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [5740ad65-4cc4-48c5-b7c6-f19c96fe7119] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:58:48:104  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [5740ad65-4cc4-48c5-b7c6-f19c96fe7119] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:58:48:105  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [5740ad65-4cc4-48c5-b7c6-f19c96fe7119] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:58:48:107  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [5740ad65-4cc4-48c5-b7c6-f19c96fe7119] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:58:48:251  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [5740ad65-4cc4-48c5-b7c6-f19c96fe7119] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774421928120_192.168.42.1_51617
+14:58:48:252  INFO 182404 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [5740ad65-4cc4-48c5-b7c6-f19c96fe7119] Notify connected event to listeners.
+14:58:48:254  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [5740ad65-4cc4-48c5-b7c6-f19c96fe7119] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:58:48:254  INFO 182404 --- [main] com.alibaba.nacos.common.remote.client   : [5740ad65-4cc4-48c5-b7c6-f19c96fe7119] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$472/0x0000000840460440
+14:58:48:339  INFO 182404 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8083 (http) with context path ''
+14:58:48:387  INFO 182404 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP item-service 192.168.42.1:8083 register finished
+14:58:48:816  INFO 182404 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [5740ad65-4cc4-48c5-b7c6-f19c96fe7119] Receive server push request, request = NotifySubscriberRequest, requestId = 650
+14:58:48:829  INFO 182404 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [5740ad65-4cc4-48c5-b7c6-f19c96fe7119] Ack server push request, request = NotifySubscriberRequest, requestId = 650
+14:59:08:283  INFO 182404 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+14:59:08:293  INFO 182404 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+14:59:08:393  INFO 182404 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+14:59:08:859  INFO 182404 --- [main] com.hmall.item.ItemApplication           : Started ItemApplication in 146.546 seconds (JVM running for 152.807)
+14:59:08:882  INFO 182404 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service.yaml, group=DEFAULT_GROUP
+14:59:08:887  INFO 182404 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service-local.yaml, group=DEFAULT_GROUP
+14:59:08:890  INFO 182404 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service, group=DEFAULT_GROUP
+14:59:31:528  INFO 87232 --- [main] com.hmall.item.ItemApplication           : The following 1 profile is active: "local"
+14:59:31:941 ERROR 87232 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 5 milliseconds, 571800 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@6439fcf1[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@2da66a44, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@527fc8e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@61bfc9bf}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:59:35:079 ERROR 87232 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 11 milliseconds, 513300 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@3731fc80[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@2da66a44, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@527fc8e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@61bfc9bf}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:59:35:081  INFO 87232 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [e1a0c194-8bb2-4c98-8242-44bad9208440_config-0] Fail to connect server, after trying 1 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:59:35:294  INFO 87232 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=6da106dc-b274-3dab-a255-fd2f65f6da05
+14:59:35:493  INFO 87232 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:59:35:494  INFO 87232 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springApplicationContextProvider' of type [io.seata.spring.boot.autoconfigure.provider.SpringApplicationContextProvider] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:59:35:496  INFO 87232 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:59:35:651  INFO 87232 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'failureHandler' of type [io.seata.tm.api.DefaultFailureHandlerImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:59:35:665  INFO 87232 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:59:35:670  INFO 87232 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:59:35:673  INFO 87232 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$562/0x0000000840553440] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:59:35:680  INFO 87232 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:59:35:694  INFO 87232 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springCloudAlibabaConfiguration' of type [io.seata.spring.boot.autoconfigure.properties.SpringCloudAlibabaConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:59:35:703  INFO 87232 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataProperties' of type [io.seata.spring.boot.autoconfigure.properties.SeataProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:59:35:712  INFO 87232 --- [main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
+14:59:35:998  INFO 87232 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+14:59:36:020  INFO 87232 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+14:59:36:307  INFO 87232 --- [main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
+14:59:36:625  INFO 87232 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+14:59:37:201  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 543411cf-dc94-4e64-961d-53e9fdb1473e
+14:59:37:202  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [543411cf-dc94-4e64-961d-53e9fdb1473e] RpcClient init label, labels = {module=naming, source=sdk}
+14:59:37:209  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [543411cf-dc94-4e64-961d-53e9fdb1473e] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:59:37:210  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [543411cf-dc94-4e64-961d-53e9fdb1473e] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:59:37:212  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [543411cf-dc94-4e64-961d-53e9fdb1473e] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:59:37:215  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [543411cf-dc94-4e64-961d-53e9fdb1473e] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:59:38:310 ERROR 87232 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 10 milliseconds, 505000 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@494fad07[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@2da66a44, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@527fc8e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@61bfc9bf}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:59:38:312  INFO 87232 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [e1a0c194-8bb2-4c98-8242-44bad9208440_config-0] Fail to connect server, after trying 2 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:59:40:234 ERROR 87232 --- [main] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 7 milliseconds, 723300 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@7573c7b5[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@2da66a44, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@527fc8e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@61bfc9bf}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.start(RpcClient.java:390) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.remote.gprc.NamingGrpcClientProxy.start(NamingGrpcClientProxy.java:96) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.remote.gprc.NamingGrpcClientProxy.<init>(NamingGrpcClientProxy.java:89) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.remote.NamingClientProxyDelegate.<init>(NamingClientProxyDelegate.java:76) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.NacosNamingService.init(NacosNamingService.java:95) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.NacosNamingService.<init>(NacosNamingService.java:81) ~[nacos-client-2.0.4.jar:na]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490) ~[na:na]
+	at com.alibaba.nacos.api.naming.NamingFactory.createNamingService(NamingFactory.java:59) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.api.NacosFactory.createNamingService(NacosFactory.java:77) ~[nacos-client-2.0.4.jar:na]
+	at io.seata.discovery.registry.nacos.NacosRegistryServiceImpl.getNamingInstance(NacosRegistryServiceImpl.java:214) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.discovery.registry.nacos.NacosRegistryServiceImpl.lookup(NacosRegistryServiceImpl.java:173) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.core.rpc.netty.NettyClientChannelManager.getAvailServerList(NettyClientChannelManager.java:257) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.core.rpc.netty.NettyClientChannelManager.reconnect(NettyClientChannelManager.java:171) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.core.rpc.netty.TmNettyRemotingClient.init(TmNettyRemotingClient.java:198) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.tm.TMClient.init(TMClient.java:47) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.spring.annotation.GlobalTransactionScanner.initClient(GlobalTransactionScanner.java:220) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.spring.annotation.GlobalTransactionScanner.afterPropertiesSet(GlobalTransactionScanner.java:512) ~[seata-all-1.5.2.jar:1.5.2]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1863) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1800) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:620) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:213) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:258) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:764) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:567) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:731) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:408) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:307) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1303) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1292) ~[spring-boot-2.7.12.jar:2.7.12]
+	at com.hmall.item.ItemApplication.main(ItemApplication.java:12) ~[classes/:na]
+
+14:59:40:238  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [543411cf-dc94-4e64-961d-53e9fdb1473e] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:59:41:630 ERROR 87232 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 3 milliseconds, 372700 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@52774b01[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@2da66a44, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@527fc8e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@61bfc9bf}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:59:41:633  INFO 87232 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [e1a0c194-8bb2-4c98-8242-44bad9208440_config-0] Fail to connect server, after trying 3 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:59:43:247 ERROR 87232 --- [main] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 4 milliseconds, 653600 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@4e7eba9f[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@2da66a44, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@527fc8e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@61bfc9bf}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.start(RpcClient.java:390) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.remote.gprc.NamingGrpcClientProxy.start(NamingGrpcClientProxy.java:96) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.remote.gprc.NamingGrpcClientProxy.<init>(NamingGrpcClientProxy.java:89) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.remote.NamingClientProxyDelegate.<init>(NamingClientProxyDelegate.java:76) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.NacosNamingService.init(NacosNamingService.java:95) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.NacosNamingService.<init>(NacosNamingService.java:81) ~[nacos-client-2.0.4.jar:na]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490) ~[na:na]
+	at com.alibaba.nacos.api.naming.NamingFactory.createNamingService(NamingFactory.java:59) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.api.NacosFactory.createNamingService(NacosFactory.java:77) ~[nacos-client-2.0.4.jar:na]
+	at io.seata.discovery.registry.nacos.NacosRegistryServiceImpl.getNamingInstance(NacosRegistryServiceImpl.java:214) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.discovery.registry.nacos.NacosRegistryServiceImpl.lookup(NacosRegistryServiceImpl.java:173) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.core.rpc.netty.NettyClientChannelManager.getAvailServerList(NettyClientChannelManager.java:257) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.core.rpc.netty.NettyClientChannelManager.reconnect(NettyClientChannelManager.java:171) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.core.rpc.netty.TmNettyRemotingClient.init(TmNettyRemotingClient.java:198) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.tm.TMClient.init(TMClient.java:47) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.spring.annotation.GlobalTransactionScanner.initClient(GlobalTransactionScanner.java:220) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.spring.annotation.GlobalTransactionScanner.afterPropertiesSet(GlobalTransactionScanner.java:512) ~[seata-all-1.5.2.jar:1.5.2]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1863) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1800) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:620) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:213) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:258) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:764) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:567) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:731) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:408) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:307) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1303) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1292) ~[spring-boot-2.7.12.jar:2.7.12]
+	at com.hmall.item.ItemApplication.main(ItemApplication.java:12) ~[classes/:na]
+
+14:59:43:251  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [543411cf-dc94-4e64-961d-53e9fdb1473e] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:59:45:062 ERROR 87232 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 10 milliseconds, 716500 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@65d678b1[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@2da66a44, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@527fc8e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@61bfc9bf}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:59:45:064  INFO 87232 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [e1a0c194-8bb2-4c98-8242-44bad9208440_config-0] Fail to connect server, after trying 4 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:59:46:259 ERROR 87232 --- [main] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 3 milliseconds, 158000 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@e886caf[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@2da66a44, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@527fc8e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@61bfc9bf}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.start(RpcClient.java:390) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.remote.gprc.NamingGrpcClientProxy.start(NamingGrpcClientProxy.java:96) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.remote.gprc.NamingGrpcClientProxy.<init>(NamingGrpcClientProxy.java:89) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.remote.NamingClientProxyDelegate.<init>(NamingClientProxyDelegate.java:76) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.NacosNamingService.init(NacosNamingService.java:95) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.NacosNamingService.<init>(NacosNamingService.java:81) ~[nacos-client-2.0.4.jar:na]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490) ~[na:na]
+	at com.alibaba.nacos.api.naming.NamingFactory.createNamingService(NamingFactory.java:59) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.api.NacosFactory.createNamingService(NacosFactory.java:77) ~[nacos-client-2.0.4.jar:na]
+	at io.seata.discovery.registry.nacos.NacosRegistryServiceImpl.getNamingInstance(NacosRegistryServiceImpl.java:214) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.discovery.registry.nacos.NacosRegistryServiceImpl.lookup(NacosRegistryServiceImpl.java:173) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.core.rpc.netty.NettyClientChannelManager.getAvailServerList(NettyClientChannelManager.java:257) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.core.rpc.netty.NettyClientChannelManager.reconnect(NettyClientChannelManager.java:171) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.core.rpc.netty.TmNettyRemotingClient.init(TmNettyRemotingClient.java:198) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.tm.TMClient.init(TMClient.java:47) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.spring.annotation.GlobalTransactionScanner.initClient(GlobalTransactionScanner.java:220) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.spring.annotation.GlobalTransactionScanner.afterPropertiesSet(GlobalTransactionScanner.java:512) ~[seata-all-1.5.2.jar:1.5.2]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1863) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1800) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:620) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:213) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:258) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:764) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:567) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:731) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:408) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:307) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1303) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1292) ~[spring-boot-2.7.12.jar:2.7.12]
+	at com.hmall.item.ItemApplication.main(ItemApplication.java:12) ~[classes/:na]
+
+14:59:46:260  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [543411cf-dc94-4e64-961d-53e9fdb1473e] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:59:46:260  INFO 87232 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [543411cf-dc94-4e64-961d-53e9fdb1473e] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+14:59:46:261  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [543411cf-dc94-4e64-961d-53e9fdb1473e] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$472/0x0000000840460440
+14:59:46:382 ERROR 87232 --- [main] com.alibaba.nacos.common.remote.client   : Send request fail, request = SubscribeServiceRequest{headers={accessToken=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc3NDQzOTk3N30.LVXkTUKfybZX2KD3iMKjbeP66yKxrD3NIVh5COA5yzA, app=unknown}, requestId='null'}, retryTimes = 0, errorMessage = Client not connected, current status:STARTING
+14:59:46:490 ERROR 87232 --- [main] com.alibaba.nacos.common.remote.client   : Send request fail, request = SubscribeServiceRequest{headers={accessToken=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc3NDQzOTk3N30.LVXkTUKfybZX2KD3iMKjbeP66yKxrD3NIVh5COA5yzA, app=unknown}, requestId='null'}, retryTimes = 1, errorMessage = Client not connected, current status:STARTING
+14:59:46:600 ERROR 87232 --- [main] com.alibaba.nacos.common.remote.client   : Send request fail, request = SubscribeServiceRequest{headers={accessToken=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc3NDQzOTk3N30.LVXkTUKfybZX2KD3iMKjbeP66yKxrD3NIVh5COA5yzA, app=unknown}, requestId='null'}, retryTimes = 2, errorMessage = Client not connected, current status:STARTING
+14:59:46:602 ERROR 87232 --- [main] i.s.c.r.netty.NettyClientChannelManager  : Failed to get available servers: Request nacos server failed: 
+
+com.alibaba.nacos.api.exception.NacosException: Request nacos server failed: 
+	at com.alibaba.nacos.client.naming.remote.gprc.NamingGrpcClientProxy.requestToServer(NamingGrpcClientProxy.java:290) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.remote.gprc.NamingGrpcClientProxy.doSubscribe(NamingGrpcClientProxy.java:230) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.remote.gprc.NamingGrpcClientProxy.subscribe(NamingGrpcClientProxy.java:215) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.remote.NamingClientProxyDelegate.subscribe(NamingClientProxyDelegate.java:147) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.NacosNamingService.getAllInstances(NacosNamingService.java:229) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.NacosNamingService.getAllInstances(NacosNamingService.java:212) ~[nacos-client-2.0.4.jar:na]
+	at io.seata.discovery.registry.nacos.NacosRegistryServiceImpl.lookup(NacosRegistryServiceImpl.java:173) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.core.rpc.netty.NettyClientChannelManager.getAvailServerList(NettyClientChannelManager.java:257) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.core.rpc.netty.NettyClientChannelManager.reconnect(NettyClientChannelManager.java:171) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.core.rpc.netty.TmNettyRemotingClient.init(TmNettyRemotingClient.java:198) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.tm.TMClient.init(TMClient.java:47) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.spring.annotation.GlobalTransactionScanner.initClient(GlobalTransactionScanner.java:220) ~[seata-all-1.5.2.jar:1.5.2]
+	at io.seata.spring.annotation.GlobalTransactionScanner.afterPropertiesSet(GlobalTransactionScanner.java:512) ~[seata-all-1.5.2.jar:1.5.2]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1863) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1800) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:620) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:213) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:258) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:764) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:567) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:731) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:408) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:307) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1303) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1292) ~[spring-boot-2.7.12.jar:2.7.12]
+	at com.hmall.item.ItemApplication.main(ItemApplication.java:12) ~[classes/:na]
+Caused by: com.alibaba.nacos.api.exception.NacosException: Client not connected, current status:STARTING
+	at com.alibaba.nacos.common.remote.client.RpcClient.request(RpcClient.java:650) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.request(RpcClient.java:630) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.remote.gprc.NamingGrpcClientProxy.requestToServer(NamingGrpcClientProxy.java:280) ~[nacos-client-2.0.4.jar:na]
+	... 30 common frames omitted
+
+14:59:46:603  INFO 87232 --- [main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[item-service] txServiceGroup[hmall]
+14:59:46:627  INFO 87232 --- [main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
+14:59:46:628  INFO 87232 --- [main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
+14:59:46:648  INFO 87232 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+14:59:46:649  INFO 87232 --- [main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[item-service] txServiceGroup[hmall]
+14:59:46:649  INFO 87232 --- [main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
+14:59:46:653  INFO 87232 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:59:47:392 ERROR 87232 --- [com.alibaba.nacos.client.naming.updater.0] com.alibaba.nacos.common.remote.client   : Send request fail, request = ServiceQueryRequest{headers={accessToken=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc3NDQzOTk3N30.LVXkTUKfybZX2KD3iMKjbeP66yKxrD3NIVh5COA5yzA, app=unknown}, requestId='null'}, retryTimes = 0, errorMessage = Client not connected, current status:STARTING
+14:59:47:425  INFO 87232 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [543411cf-dc94-4e64-961d-53e9fdb1473e] Success to connect a server [192.168.42.130:8848], connectionId = 1774421986959_192.168.42.1_59643
+14:59:47:425  INFO 87232 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [e1a0c194-8bb2-4c98-8242-44bad9208440_config-0] Success to connect a server [192.168.42.130:8848], connectionId = 1774421986961_192.168.42.1_59637
+14:59:47:428  INFO 87232 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [543411cf-dc94-4e64-961d-53e9fdb1473e] Notify connected event to listeners.
+14:59:47:428  INFO 87232 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [e1a0c194-8bb2-4c98-8242-44bad9208440_config-0] Notify connected event to listeners.
+14:59:47:500 ERROR 87232 --- [com.alibaba.nacos.client.naming.updater.0] com.alibaba.nacos.common.remote.client   : Send request fail, request = ServiceQueryRequest{headers={accessToken=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc3NDQzOTk3N30.LVXkTUKfybZX2KD3iMKjbeP66yKxrD3NIVh5COA5yzA, app=unknown}, requestId='null'}, retryTimes = 1, errorMessage = Client not connected, current status:STARTING
+14:59:47:866  INFO 87232 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+14:59:47:908  INFO 87232 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+14:59:47:910  INFO 87232 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+14:59:48:792  INFO 87232 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+14:59:48:794  INFO 87232 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 17198 ms
+14:59:49:553  INFO 87232 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+14:59:49:857  INFO 87232 --- [nacos-grpc-client-executor-11] com.alibaba.nacos.common.remote.client   : [543411cf-dc94-4e64-961d-53e9fdb1473e] Receive server push request, request = NotifySubscriberRequest, requestId = 654
+14:59:49:869  INFO 87232 --- [nacos-grpc-client-executor-11] com.alibaba.nacos.common.remote.client   : [543411cf-dc94-4e64-961d-53e9fdb1473e] Ack server push request, request = NotifySubscriberRequest, requestId = 654
+14:59:50:561  INFO 87232 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+14:59:51:445  INFO 87232 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.42.130:8099
+14:59:51:446  INFO 87232 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : RM will register :jdbc:mysql://192.168.42.130:3306/hm-item
+14:59:51:464  INFO 87232 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:RMROLE,address:192.168.42.130:8099,msg:< RegisterRMRequest{resourceIds='jdbc:mysql://192.168.42.130:3306/hm-item', applicationId='item-service', transactionServiceGroup='hmall'} >
+15:00:01:808  INFO 87232 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : register RM success. client version:1.5.2, server version:1.5.2,channel:[id: 0xe19ef284, L:/192.168.42.1:53335 - R:/192.168.42.130:8099]
+15:00:01:833  INFO 87232 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 559 ms, version:1.5.2,role:RMROLE,channel:[id: 0xe19ef284, L:/192.168.42.1:53335 - R:/192.168.42.130:8099]
+15:00:28:532  WARN 182404 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+15:00:28:532  WARN 182404 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+15:00:28:533  WARN 182404 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+15:00:28:535  WARN 182404 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+15:00:28:620  WARN 87232 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+15:00:28:621  WARN 87232 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+15:00:28:622  WARN 87232 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+15:00:28:626  WARN 87232 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+15:00:36:601  INFO 87232 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.42.130:8099
+15:00:37:390  INFO 182404 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+15:00:37:397  INFO 182404 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+15:00:37:723  INFO 182404 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+15:00:37:723  INFO 182404 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@1162e127[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+15:00:37:723  INFO 182404 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1774421928120_192.168.42.1_51617
+15:00:37:724  INFO 182404 --- [SpringContextShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@4a02b5ec[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 29]
+15:00:37:735  INFO 182404 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+15:00:37:781  INFO 182404 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+15:00:37:785  INFO 182404 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0x5f038c58, L:/192.168.42.1:50513 ! R:/192.168.42.130:8099]
+15:00:37:786  INFO 182404 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0x5f038c58, L:/192.168.42.1:50513 ! R:/192.168.42.130:8099]
+15:00:37:786  INFO 182404 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0x5f038c58, L:/192.168.42.1:50513 ! R:/192.168.42.130:8099]
+15:00:37:787  INFO 182404 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0x5f038c58, L:/192.168.42.1:50513 ! R:/192.168.42.130:8099]
+15:00:37:787  INFO 182404 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x5f038c58, L:/192.168.42.1:50513 ! R:/192.168.42.130:8099]) will closed
+15:00:37:787  INFO 182404 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x5f038c58, L:/192.168.42.1:50513 ! R:/192.168.42.130:8099]) will closed
+15:00:37:795  INFO 182404 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0xd10c8f86, L:/192.168.42.1:64337 ! R:/192.168.42.130:8099]
+15:00:37:795  INFO 182404 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0xd10c8f86, L:/192.168.42.1:64337 ! R:/192.168.42.130:8099]
+15:00:37:795  INFO 182404 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0xd10c8f86, L:/192.168.42.1:64337 ! R:/192.168.42.130:8099]
+15:00:37:796  INFO 182404 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0xd10c8f86, L:/192.168.42.1:64337 ! R:/192.168.42.130:8099]
+15:00:37:797  INFO 182404 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xd10c8f86, L:/192.168.42.1:64337 ! R:/192.168.42.130:8099]) will closed
+15:00:37:797  INFO 182404 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xd10c8f86, L:/192.168.42.1:64337 ! R:/192.168.42.130:8099]) will closed
+15:00:38:333  INFO 87232 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+15:00:41:001  INFO 87232 --- [timeoutChecker_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:TMROLE,address:192.168.42.130:8099,msg:< RegisterTMRequest{applicationId='item-service', transactionServiceGroup='hmall'} >
+15:00:41:015  INFO 87232 --- [timeoutChecker_1_1] i.s.c.rpc.netty.TmNettyRemotingClient    : register TM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x8393970e, L:/192.168.42.1:58067 - R:/192.168.42.130:8099]
+15:00:41:016  INFO 87232 --- [timeoutChecker_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 10 ms, version:1.5.2,role:TMROLE,channel:[id: 0x8393970e, L:/192.168.42.1:58067 - R:/192.168.42.130:8099]
+15:00:43:623  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 0d8cc48e-f993-40dc-a100-035ec5090fa5
+15:00:43:624  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [0d8cc48e-f993-40dc-a100-035ec5090fa5] RpcClient init label, labels = {module=naming, source=sdk}
+15:00:43:625  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [0d8cc48e-f993-40dc-a100-035ec5090fa5] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+15:00:43:626  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [0d8cc48e-f993-40dc-a100-035ec5090fa5] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+15:00:43:626  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [0d8cc48e-f993-40dc-a100-035ec5090fa5] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+15:00:43:626  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [0d8cc48e-f993-40dc-a100-035ec5090fa5] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+15:00:43:750  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [0d8cc48e-f993-40dc-a100-035ec5090fa5] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774422043633_192.168.42.1_57521
+15:00:43:750  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [0d8cc48e-f993-40dc-a100-035ec5090fa5] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+15:00:43:750  INFO 87232 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [0d8cc48e-f993-40dc-a100-035ec5090fa5] Notify connected event to listeners.
+15:00:43:750  INFO 87232 --- [main] com.alibaba.nacos.common.remote.client   : [0d8cc48e-f993-40dc-a100-035ec5090fa5] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$472/0x0000000840460440
+15:00:43:786  INFO 87232 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+15:00:43:798  INFO 87232 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP item-service 192.168.42.1:8081 register finished
+15:00:44:264  INFO 87232 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [0d8cc48e-f993-40dc-a100-035ec5090fa5] Receive server push request, request = NotifySubscriberRequest, requestId = 657
+15:00:44:267  INFO 87232 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [0d8cc48e-f993-40dc-a100-035ec5090fa5] Ack server push request, request = NotifySubscriberRequest, requestId = 657

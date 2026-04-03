@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: trade-service #微服务名称
+  profiles:
+    active: dev
+  cloud:
+    nacos:
+      server-addr: 192.168.42.130:8848
+      config:
+        file-extension: yaml
+        shared-configs:
+          - data-id: share-jdbc.yaml
+          - data-id: share-log.yaml
+          - data-id: share-swagger.yaml
+          - data-id: shared-seata.yaml
+          - data-id: shared-mq.yaml

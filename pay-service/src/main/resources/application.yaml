@@ -1,0 +1,11 @@
+server:
+  port: 8086
+hm:
+  db:
+    database: hm-pay
+  swagger:
+    title: "黑马商城支付服务接口文档"
+    package: com.hmall.pay.controller
+
+
+

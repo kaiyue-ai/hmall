@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: item-service #微服务名称
+  profiles:
+    active: local
+  cloud:
+    nacos:
+      server-addr: 192.168.42.131:8848
+      config:
+        file-extension: yaml
+        shared-configs:
+          - data-id: share_jdbc.yaml
+          - data-id: share-log.yaml
+          - data-id: share-swagger.yaml
+          - data-id: shared-seata.yaml

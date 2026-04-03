@@ -1,0 +1,948 @@
+14:21:26:168  INFO 134096 --- [main] com.hmall.gateway.GatewayApplication     : The following 1 profile is active: "dev"
+14:21:27:693 ERROR 134096 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 4 milliseconds, 259400 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@959dd40[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@77a074b4, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@333c8791, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@6c0e13b7}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:21:28:413  INFO 134096 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=d6b8e795-c68a-3a7e-8ac5-175cf2d99463
+14:21:28:617  INFO 134096 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:21:28:619  INFO 134096 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:21:28:622  INFO 134096 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:21:29:383 ERROR 134096 --- [main] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=ac8e643dab2f939b9c58f0a84977c495, Client-RequestTS=1774419689266, exConfigInfo=true, notify=false, Timestamp=1774419689267}, requestId='null'}, retryTimes = 0, errorMessage = Client not connected, current status:STARTING
+14:21:29:492 ERROR 134096 --- [main] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=ac8e643dab2f939b9c58f0a84977c495, Client-RequestTS=1774419689266, exConfigInfo=true, notify=false, Timestamp=1774419689267}, requestId='null'}, retryTimes = 1, errorMessage = Client not connected, current status:STARTING
+14:21:29:601 ERROR 134096 --- [main] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=ac8e643dab2f939b9c58f0a84977c495, Client-RequestTS=1774419689266, exConfigInfo=true, notify=false, Timestamp=1774419689267}, requestId='null'}, retryTimes = 2, errorMessage = Client not connected, current status:STARTING
+14:21:29:601  INFO 134096 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [2a249477-beb1-4629-81b9-4612a0236fc0_config-0] Success to connect a server [192.168.42.130:8848], connectionId = 1774419689184_192.168.42.1_53412
+14:21:29:602  INFO 134096 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [2a249477-beb1-4629-81b9-4612a0236fc0_config-0] Notify connected event to listeners.
+14:21:29:644 DEBUG 134096 --- [main] c.h.g.config.routers.DynamicRouteLoader  : 监听到路由配置信息:[
+    {
+        "id": "item",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/items/**", "_genkey_1":"/search/**"}
+        }],
+        "filters": [],
+        "uri": "lb://item-service"
+    },
+    {
+        "id": "cart",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/carts/**"}
+        }],
+        "filters": [],
+        "uri": "lb://cart-service"
+    },
+    {
+        "id": "user",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/users/**", "_genkey_1":"/addresses/**"}
+        }],
+        "filters": [],
+        "uri": "lb://user-service"
+    },
+    {
+        "id": "trade",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/orders/**"}
+        }],
+        "filters": [],
+        "uri": "lb://trade-service"
+    },
+    {
+        "id": "pay",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/pay-orders/**"}
+        }],
+        "filters": [],
+        "uri": "lb://pay-service"
+    }
+]
+14:21:47:703  INFO 134096 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+14:21:47:704  INFO 134096 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+14:21:47:705  INFO 134096 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+14:21:47:705  INFO 134096 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+14:21:47:705  INFO 134096 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+14:21:47:706  INFO 134096 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+14:21:47:706  INFO 134096 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+14:21:47:706  INFO 134096 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+14:21:47:706  INFO 134096 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+14:21:47:707  INFO 134096 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+14:21:47:707  INFO 134096 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+14:21:47:707  INFO 134096 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+14:21:47:707  INFO 134096 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+14:21:47:707  INFO 134096 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+14:21:57:534  INFO 134096 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 2e1d4887-47a5-4988-a100-2f89d7be50ee
+14:21:57:535  INFO 134096 --- [main] com.alibaba.nacos.common.remote.client   : [2e1d4887-47a5-4988-a100-2f89d7be50ee] RpcClient init label, labels = {module=naming, source=sdk}
+14:21:57:543  INFO 134096 --- [main] com.alibaba.nacos.common.remote.client   : [2e1d4887-47a5-4988-a100-2f89d7be50ee] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:21:57:544  INFO 134096 --- [main] com.alibaba.nacos.common.remote.client   : [2e1d4887-47a5-4988-a100-2f89d7be50ee] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:21:57:545  INFO 134096 --- [main] com.alibaba.nacos.common.remote.client   : [2e1d4887-47a5-4988-a100-2f89d7be50ee] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:21:57:548  INFO 134096 --- [main] com.alibaba.nacos.common.remote.client   : [2e1d4887-47a5-4988-a100-2f89d7be50ee] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:21:57:792  INFO 134096 --- [main] com.alibaba.nacos.common.remote.client   : [2e1d4887-47a5-4988-a100-2f89d7be50ee] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774419717583_192.168.42.1_53634
+14:21:57:794  INFO 134096 --- [main] com.alibaba.nacos.common.remote.client   : [2e1d4887-47a5-4988-a100-2f89d7be50ee] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:21:57:794  INFO 134096 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [2e1d4887-47a5-4988-a100-2f89d7be50ee] Notify connected event to listeners.
+14:21:57:795  INFO 134096 --- [main] com.alibaba.nacos.common.remote.client   : [2e1d4887-47a5-4988-a100-2f89d7be50ee] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$466/0x000000084035b440
+14:21:58:440  INFO 134096 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [2e1d4887-47a5-4988-a100-2f89d7be50ee] Receive server push request, request = NotifySubscriberRequest, requestId = 599
+14:21:58:456  INFO 134096 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [2e1d4887-47a5-4988-a100-2f89d7be50ee] Ack server push request, request = NotifySubscriberRequest, requestId = 599
+14:22:04:738  INFO 134096 --- [main] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8080
+14:22:22:515  INFO 134096 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP gateway-service 192.168.42.1:8080 register finished
+14:22:22:566  INFO 134096 --- [main] com.hmall.gateway.GatewayApplication     : Started GatewayApplication in 99.271 seconds (JVM running for 106.024)
+14:22:22:576  INFO 134096 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway-service-dev.yaml, group=DEFAULT_GROUP
+14:22:22:581  INFO 134096 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway-service, group=DEFAULT_GROUP
+14:22:22:582  INFO 134096 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway-service.yaml, group=DEFAULT_GROUP
+14:22:23:088  INFO 134096 --- [nacos-grpc-client-executor-17] com.alibaba.nacos.common.remote.client   : [2e1d4887-47a5-4988-a100-2f89d7be50ee] Receive server push request, request = NotifySubscriberRequest, requestId = 601
+14:22:23:103  INFO 134096 --- [nacos-grpc-client-executor-17] com.alibaba.nacos.common.remote.client   : [2e1d4887-47a5-4988-a100-2f89d7be50ee] Ack server push request, request = NotifySubscriberRequest, requestId = 601
+14:24:06:573  WARN 134096 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+14:24:06:573  WARN 134096 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+14:24:06:574  WARN 134096 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+14:24:06:574  WARN 134096 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+14:24:06:611  INFO 134096 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+14:24:06:621  INFO 134096 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+14:24:06:955  INFO 134096 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+14:24:06:955  INFO 134096 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@4212e9ff[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+14:24:06:956  INFO 134096 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1774419717583_192.168.42.1_53634
+14:24:06:956  INFO 134096 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@577c4139[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 52]
+14:26:31:917  INFO 175832 --- [main] com.hmall.gateway.GatewayApplication     : The following 1 profile is active: "dev"
+14:26:33:328  INFO 175832 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=d6b8e795-c68a-3a7e-8ac5-175cf2d99463
+14:26:33:454 ERROR 175832 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 11 milliseconds, 623900 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@7ed39562[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@6c0e13b7, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@22eaa86e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@561b7d53}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:26:33:478  INFO 175832 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:26:33:480  INFO 175832 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:26:33:482  INFO 175832 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:26:33:919 ERROR 175832 --- [main] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=6b6032f5afb0709b6388d73f49c09364, Client-RequestTS=1774419993811, exConfigInfo=true, notify=false, Timestamp=1774419993811}, requestId='null'}, retryTimes = 0, errorMessage = Client not connected, current status:STARTING
+14:26:34:028 ERROR 175832 --- [main] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=6b6032f5afb0709b6388d73f49c09364, Client-RequestTS=1774419993811, exConfigInfo=true, notify=false, Timestamp=1774419993811}, requestId='null'}, retryTimes = 1, errorMessage = Client not connected, current status:STARTING
+14:26:34:137 ERROR 175832 --- [main] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=6b6032f5afb0709b6388d73f49c09364, Client-RequestTS=1774419993811, exConfigInfo=true, notify=false, Timestamp=1774419993811}, requestId='null'}, retryTimes = 2, errorMessage = Client not connected, current status:STARTING
+14:26:34:158 DEBUG 175832 --- [main] c.h.g.config.routers.DynamicRouteLoader  : 监听到路由配置信息:[
+    {
+        "id": "item",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/items/**", "_genkey_1":"/search/**"}
+        }],
+        "filters": [],
+        "uri": "lb://item-service"
+    },
+    {
+        "id": "cart",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/carts/**"}
+        }],
+        "filters": [],
+        "uri": "lb://cart-service"
+    },
+    {
+        "id": "user",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/users/**", "_genkey_1":"/addresses/**"}
+        }],
+        "filters": [],
+        "uri": "lb://user-service"
+    },
+    {
+        "id": "trade",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/orders/**"}
+        }],
+        "filters": [],
+        "uri": "lb://trade-service"
+    },
+    {
+        "id": "pay",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/pay-orders/**"}
+        }],
+        "filters": [],
+        "uri": "lb://pay-service"
+    }
+]
+14:26:34:278 ERROR 175832 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=d5e29f9b7c448ed063b5b238b5a86137, Client-RequestTS=1774419994160, exConfigInfo=true, Timestamp=1774419994160}, requestId='null'}, retryTimes = 0, errorMessage = Client not connected, current status:STARTING
+14:26:34:384 ERROR 175832 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=d5e29f9b7c448ed063b5b238b5a86137, Client-RequestTS=1774419994160, exConfigInfo=true, Timestamp=1774419994160}, requestId='null'}, retryTimes = 1, errorMessage = Client not connected, current status:STARTING
+14:26:34:492 ERROR 175832 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=d5e29f9b7c448ed063b5b238b5a86137, Client-RequestTS=1774419994160, exConfigInfo=true, Timestamp=1774419994160}, requestId='null'}, retryTimes = 2, errorMessage = Client not connected, current status:STARTING
+14:26:34:772  INFO 175832 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [176f5b32-d3ca-4dbc-abcd-0b3d63d1434c_config-0] Success to connect a server [192.168.42.130:8848], connectionId = 1774419994456_192.168.42.1_61163
+14:26:34:899  INFO 175832 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [176f5b32-d3ca-4dbc-abcd-0b3d63d1434c_config-0] Notify connected event to listeners.
+14:26:46:174  INFO 177892 --- [main] com.hmall.gateway.GatewayApplication     : The following 1 profile is active: "dev"
+14:26:47:422  INFO 175832 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+14:26:47:422  INFO 175832 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+14:26:47:423  INFO 175832 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+14:26:47:423  INFO 175832 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+14:26:47:423  INFO 175832 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+14:26:47:423  INFO 175832 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+14:26:47:423  INFO 175832 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+14:26:47:423  INFO 175832 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+14:26:47:423  INFO 175832 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+14:26:47:423  INFO 175832 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+14:26:47:424  INFO 175832 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+14:26:47:424  INFO 175832 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+14:26:47:424  INFO 175832 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+14:26:47:424  INFO 175832 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+14:26:47:510  INFO 177892 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=d6b8e795-c68a-3a7e-8ac5-175cf2d99463
+14:26:47:617  INFO 177892 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:26:47:619  INFO 177892 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:26:47:622  INFO 177892 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:26:47:928 DEBUG 177892 --- [main] c.h.g.config.routers.DynamicRouteLoader  : 监听到路由配置信息:[
+    {
+        "id": "item",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/items/**", "_genkey_1":"/search/**"}
+        }],
+        "filters": [],
+        "uri": "lb://item-service"
+    },
+    {
+        "id": "cart",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/carts/**"}
+        }],
+        "filters": [],
+        "uri": "lb://cart-service"
+    },
+    {
+        "id": "user",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/users/**", "_genkey_1":"/addresses/**"}
+        }],
+        "filters": [],
+        "uri": "lb://user-service"
+    },
+    {
+        "id": "trade",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/orders/**"}
+        }],
+        "filters": [],
+        "uri": "lb://trade-service"
+    },
+    {
+        "id": "pay",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/pay-orders/**"}
+        }],
+        "filters": [],
+        "uri": "lb://pay-service"
+    }
+]
+14:26:55:266  INFO 175832 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 7391fc9c-a6b1-445d-93db-0e5879448739
+14:26:55:266  INFO 175832 --- [main] com.alibaba.nacos.common.remote.client   : [7391fc9c-a6b1-445d-93db-0e5879448739] RpcClient init label, labels = {module=naming, source=sdk}
+14:26:55:270  INFO 175832 --- [main] com.alibaba.nacos.common.remote.client   : [7391fc9c-a6b1-445d-93db-0e5879448739] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:26:55:270  INFO 175832 --- [main] com.alibaba.nacos.common.remote.client   : [7391fc9c-a6b1-445d-93db-0e5879448739] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:26:55:271  INFO 175832 --- [main] com.alibaba.nacos.common.remote.client   : [7391fc9c-a6b1-445d-93db-0e5879448739] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:26:55:272  INFO 175832 --- [main] com.alibaba.nacos.common.remote.client   : [7391fc9c-a6b1-445d-93db-0e5879448739] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:26:55:449  INFO 175832 --- [main] com.alibaba.nacos.common.remote.client   : [7391fc9c-a6b1-445d-93db-0e5879448739] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774420015295_192.168.42.1_61210
+14:26:55:449  INFO 175832 --- [main] com.alibaba.nacos.common.remote.client   : [7391fc9c-a6b1-445d-93db-0e5879448739] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:26:55:449  INFO 175832 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [7391fc9c-a6b1-445d-93db-0e5879448739] Notify connected event to listeners.
+14:26:55:450  INFO 175832 --- [main] com.alibaba.nacos.common.remote.client   : [7391fc9c-a6b1-445d-93db-0e5879448739] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$466/0x0000000840383c40
+14:26:56:094  INFO 175832 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [7391fc9c-a6b1-445d-93db-0e5879448739] Receive server push request, request = NotifySubscriberRequest, requestId = 612
+14:26:56:100  INFO 175832 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [7391fc9c-a6b1-445d-93db-0e5879448739] Ack server push request, request = NotifySubscriberRequest, requestId = 612
+14:27:01:164  INFO 175832 --- [main] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8080
+14:27:03:621  INFO 177892 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+14:27:03:622  INFO 177892 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+14:27:03:622  INFO 177892 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+14:27:03:622  INFO 177892 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+14:27:03:622  INFO 177892 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+14:27:03:622  INFO 177892 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+14:27:03:623  INFO 177892 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+14:27:03:623  INFO 177892 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+14:27:03:623  INFO 177892 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+14:27:03:624  INFO 177892 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+14:27:03:624  INFO 177892 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+14:27:03:624  INFO 177892 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+14:27:03:624  INFO 177892 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+14:27:03:624  INFO 177892 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+14:27:07:828  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of bfb48f5c-3fa1-4c85-bbeb-aa229de0c9ea
+14:27:07:829  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [bfb48f5c-3fa1-4c85-bbeb-aa229de0c9ea] RpcClient init label, labels = {module=naming, source=sdk}
+14:27:07:831  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [bfb48f5c-3fa1-4c85-bbeb-aa229de0c9ea] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:27:07:831  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [bfb48f5c-3fa1-4c85-bbeb-aa229de0c9ea] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:27:07:832  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [bfb48f5c-3fa1-4c85-bbeb-aa229de0c9ea] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:27:07:832  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [bfb48f5c-3fa1-4c85-bbeb-aa229de0c9ea] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:27:07:975  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [bfb48f5c-3fa1-4c85-bbeb-aa229de0c9ea] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774420027847_192.168.42.1_61284
+14:27:07:976  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [bfb48f5c-3fa1-4c85-bbeb-aa229de0c9ea] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:27:07:976  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [bfb48f5c-3fa1-4c85-bbeb-aa229de0c9ea] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$466/0x000000084035a840
+14:27:07:976  INFO 177892 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [bfb48f5c-3fa1-4c85-bbeb-aa229de0c9ea] Notify connected event to listeners.
+14:27:08:189  INFO 175832 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP gateway-service 192.168.42.1:8080 register finished
+14:27:08:211  INFO 175832 --- [main] com.hmall.gateway.GatewayApplication     : Started GatewayApplication in 87.714 seconds (JVM running for 96.555)
+14:27:08:215  INFO 175832 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway-service-dev.yaml, group=DEFAULT_GROUP
+14:27:08:218  INFO 175832 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway-service, group=DEFAULT_GROUP
+14:27:08:219  INFO 175832 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway-service.yaml, group=DEFAULT_GROUP
+14:27:08:572  INFO 175832 --- [nacos-grpc-client-executor-10] com.alibaba.nacos.common.remote.client   : [7391fc9c-a6b1-445d-93db-0e5879448739] Receive server push request, request = NotifySubscriberRequest, requestId = 614
+14:27:08:581  INFO 175832 --- [nacos-grpc-client-executor-10] com.alibaba.nacos.common.remote.client   : [7391fc9c-a6b1-445d-93db-0e5879448739] Ack server push request, request = NotifySubscriberRequest, requestId = 614
+14:27:08:589  INFO 177892 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [bfb48f5c-3fa1-4c85-bbeb-aa229de0c9ea] Receive server push request, request = NotifySubscriberRequest, requestId = 613
+14:27:08:598  INFO 177892 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [bfb48f5c-3fa1-4c85-bbeb-aa229de0c9ea] Ack server push request, request = NotifySubscriberRequest, requestId = 613
+14:27:10:683  WARN 177892 --- [main] onfigReactiveWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8080 is already in use
+14:27:11:347  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+14:27:11:347  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@740ad32e[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+14:27:11:347  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : Close current connection 1774420027847_192.168.42.1_61284
+14:27:11:348  INFO 177892 --- [main] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@7f41d979[Running, pool size = 7, active threads = 0, queued tasks = 0, completed tasks = 7]
+14:27:11:352  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of b87e87d1-952c-4368-9a7f-d8b175a4c3db
+14:27:11:352  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [b87e87d1-952c-4368-9a7f-d8b175a4c3db] RpcClient init label, labels = {module=naming, source=sdk}
+14:27:11:353  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [b87e87d1-952c-4368-9a7f-d8b175a4c3db] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:27:11:353  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [b87e87d1-952c-4368-9a7f-d8b175a4c3db] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:27:11:353  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [b87e87d1-952c-4368-9a7f-d8b175a4c3db] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:27:11:354  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [b87e87d1-952c-4368-9a7f-d8b175a4c3db] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:27:11:354  INFO 177892 --- [grpc-nio-worker-ELG-1-8] c.a.n.s.i.g.i.AbstractClientStream       : Received trailers on closed stream:
+ Metadata()
+ {2}
+14:27:11:497  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [b87e87d1-952c-4368-9a7f-d8b175a4c3db] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774420031370_192.168.42.1_59366
+14:27:11:497  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [b87e87d1-952c-4368-9a7f-d8b175a4c3db] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:27:11:497  INFO 177892 --- [main] com.alibaba.nacos.common.remote.client   : [b87e87d1-952c-4368-9a7f-d8b175a4c3db] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$466/0x000000084035a840
+14:27:11:497  INFO 177892 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [b87e87d1-952c-4368-9a7f-d8b175a4c3db] Notify connected event to listeners.
+14:27:13:607  INFO 177892 --- [main] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+14:27:13:645 ERROR 177892 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+14:27:13:647  WARN 177892 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+14:27:13:647  WARN 177892 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+14:27:13:647  WARN 177892 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+14:27:13:648  WARN 177892 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+14:29:11:140  WARN 175832 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+14:29:11:140  WARN 175832 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+14:29:11:140  WARN 175832 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+14:29:11:141  WARN 175832 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+14:29:11:157  INFO 175832 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+14:29:11:162  INFO 175832 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+14:29:11:491  INFO 175832 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+14:29:11:491  INFO 175832 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@768246e3[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+14:29:11:491  INFO 175832 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1774420015295_192.168.42.1_61210
+14:29:11:492  INFO 175832 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@1c234532[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 43]
+14:29:36:600  INFO 190896 --- [main] com.hmall.gateway.GatewayApplication     : The following 1 profile is active: "dev"
+14:29:38:613  INFO 190896 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=d6b8e795-c68a-3a7e-8ac5-175cf2d99463
+14:29:38:767  INFO 190896 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:29:38:770  INFO 190896 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:29:38:772  INFO 190896 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:29:39:228 DEBUG 190896 --- [main] c.h.g.config.routers.DynamicRouteLoader  : 监听到路由配置信息:[
+    {
+        "id": "item",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/items/**", "_genkey_1":"/search/**"}
+        }],
+        "filters": [],
+        "uri": "lb://item-service"
+    },
+    {
+        "id": "cart",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/carts/**"}
+        }],
+        "filters": [],
+        "uri": "lb://cart-service"
+    },
+    {
+        "id": "user",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/users/**", "_genkey_1":"/addresses/**"}
+        }],
+        "filters": [],
+        "uri": "lb://user-service"
+    },
+    {
+        "id": "trade",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/orders/**"}
+        }],
+        "filters": [],
+        "uri": "lb://trade-service"
+    },
+    {
+        "id": "pay",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/pay-orders/**"}
+        }],
+        "filters": [],
+        "uri": "lb://pay-service"
+    }
+]
+14:29:49:799  INFO 190896 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+14:29:49:800  INFO 190896 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+14:29:49:800  INFO 190896 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+14:29:49:801  INFO 190896 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+14:29:49:801  INFO 190896 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+14:29:49:801  INFO 190896 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+14:29:49:802  INFO 190896 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+14:29:49:802  INFO 190896 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+14:29:49:802  INFO 190896 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+14:29:49:802  INFO 190896 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+14:29:49:802  INFO 190896 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+14:29:49:803  INFO 190896 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+14:29:49:803  INFO 190896 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+14:29:49:804  INFO 190896 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+14:29:53:325  INFO 190896 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 09328fb9-cf90-450f-85d3-85a2a3294e59
+14:29:53:327  INFO 190896 --- [main] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] RpcClient init label, labels = {module=naming, source=sdk}
+14:29:53:329  INFO 190896 --- [main] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:29:53:329  INFO 190896 --- [main] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:29:53:329  INFO 190896 --- [main] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:29:53:330  INFO 190896 --- [main] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:29:53:452  INFO 190896 --- [main] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774420193339_192.168.42.1_51758
+14:29:53:452  INFO 190896 --- [main] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:29:53:452  INFO 190896 --- [main] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$466/0x0000000840383c40
+14:29:53:452  INFO 190896 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Notify connected event to listeners.
+14:29:54:006  INFO 190896 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Receive server push request, request = NotifySubscriberRequest, requestId = 615
+14:29:54:011  INFO 190896 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Ack server push request, request = NotifySubscriberRequest, requestId = 615
+14:29:55:868  INFO 190896 --- [main] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8080
+14:30:02:786  INFO 190896 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP gateway-service 192.168.42.1:8080 register finished
+14:30:02:817  INFO 190896 --- [main] com.hmall.gateway.GatewayApplication     : Started GatewayApplication in 42.609 seconds (JVM running for 47.15)
+14:30:02:822  INFO 190896 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway-service-dev.yaml, group=DEFAULT_GROUP
+14:30:02:824  INFO 190896 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway-service, group=DEFAULT_GROUP
+14:30:02:826  INFO 190896 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway-service.yaml, group=DEFAULT_GROUP
+14:30:03:331  INFO 190896 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Receive server push request, request = NotifySubscriberRequest, requestId = 616
+14:30:03:346  INFO 190896 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Ack server push request, request = NotifySubscriberRequest, requestId = 616
+14:31:52:477  INFO 190896 --- [nacos-grpc-client-executor-33] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Receive server push request, request = NotifySubscriberRequest, requestId = 617
+14:31:52:480  INFO 190896 --- [nacos-grpc-client-executor-33] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Ack server push request, request = NotifySubscriberRequest, requestId = 617
+14:32:00:697  INFO 190896 --- [nacos-grpc-client-executor-37] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Receive server push request, request = NotifySubscriberRequest, requestId = 618
+14:32:00:697  INFO 190896 --- [nacos-grpc-client-executor-37] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Ack server push request, request = NotifySubscriberRequest, requestId = 618
+14:32:42:556  INFO 190896 --- [nacos-grpc-client-executor-48] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Receive server push request, request = NotifySubscriberRequest, requestId = 622
+14:32:42:557  INFO 190896 --- [nacos-grpc-client-executor-48] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Ack server push request, request = NotifySubscriberRequest, requestId = 622
+14:32:58:173  INFO 190896 --- [nacos-grpc-client-executor-53] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Receive server push request, request = NotifySubscriberRequest, requestId = 623
+14:32:58:175  INFO 190896 --- [nacos-grpc-client-executor-53] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Ack server push request, request = NotifySubscriberRequest, requestId = 623
+14:33:08:129  INFO 190896 --- [nacos-grpc-client-executor-57] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Receive server push request, request = NotifySubscriberRequest, requestId = 626
+14:33:08:129  INFO 190896 --- [nacos-grpc-client-executor-57] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Ack server push request, request = NotifySubscriberRequest, requestId = 626
+14:41:17:677  INFO 190896 --- [nacos-grpc-client-executor-167] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Receive server push request, request = NotifySubscriberRequest, requestId = 628
+14:41:17:680  INFO 190896 --- [nacos-grpc-client-executor-167] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Ack server push request, request = NotifySubscriberRequest, requestId = 628
+14:42:09:029  INFO 190896 --- [nacos-grpc-client-executor-181] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Receive server push request, request = NotifySubscriberRequest, requestId = 631
+14:42:09:031  INFO 190896 --- [nacos-grpc-client-executor-181] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Ack server push request, request = NotifySubscriberRequest, requestId = 631
+14:47:20:231  INFO 190896 --- [nacos-grpc-client-executor-251] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Receive server push request, request = NotifySubscriberRequest, requestId = 635
+14:47:20:238  INFO 190896 --- [nacos-grpc-client-executor-251] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Ack server push request, request = NotifySubscriberRequest, requestId = 635
+14:51:46:853  INFO 190896 --- [nacos-grpc-client-executor-310] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Receive server push request, request = NotifySubscriberRequest, requestId = 638
+14:51:46:856  INFO 190896 --- [nacos-grpc-client-executor-310] com.alibaba.nacos.common.remote.client   : [09328fb9-cf90-450f-85d3-85a2a3294e59] Ack server push request, request = NotifySubscriberRequest, requestId = 638
+14:53:55:391  WARN 190896 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+14:53:55:391  WARN 190896 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+14:53:55:391  WARN 190896 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+14:53:55:393  WARN 190896 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+14:53:55:421  INFO 190896 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+14:53:55:428  INFO 190896 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+14:53:55:765  INFO 190896 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+14:53:55:765  INFO 190896 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@54238f3d[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+14:53:55:765  INFO 190896 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1774420193339_192.168.42.1_51758
+14:53:55:766  INFO 190896 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@391f14c[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 340]
+14:58:18:327  INFO 186944 --- [main] com.hmall.gateway.GatewayApplication     : The following 1 profile is active: "dev"
+14:58:19:748 ERROR 186944 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 15 milliseconds, 369900 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@d79ced[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@69d23296, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@3c3820bb, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@376c7d7d}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run$$$capture(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:58:21:119  INFO 186944 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=d6b8e795-c68a-3a7e-8ac5-175cf2d99463
+14:58:21:342  INFO 186944 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:58:21:345  INFO 186944 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:58:21:353  INFO 186944 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:58:21:952 ERROR 186944 --- [main] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=5e47872fc151e26f380384f5957d9354, Client-RequestTS=1774421901837, exConfigInfo=true, notify=false, Timestamp=1774421901837}, requestId='null'}, retryTimes = 0, errorMessage = Client not connected, current status:STARTING
+14:58:22:061 ERROR 186944 --- [main] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=5e47872fc151e26f380384f5957d9354, Client-RequestTS=1774421901837, exConfigInfo=true, notify=false, Timestamp=1774421901837}, requestId='null'}, retryTimes = 1, errorMessage = Client not connected, current status:STARTING
+14:58:22:170 ERROR 186944 --- [main] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=5e47872fc151e26f380384f5957d9354, Client-RequestTS=1774421901837, exConfigInfo=true, notify=false, Timestamp=1774421901837}, requestId='null'}, retryTimes = 2, errorMessage = Client not connected, current status:STARTING
+14:58:22:223 DEBUG 186944 --- [main] c.h.g.config.routers.DynamicRouteLoader  : 监听到路由配置信息:[
+    {
+        "id": "item",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/items/**", "_genkey_1":"/search/**"}
+        }],
+        "filters": [],
+        "uri": "lb://item-service"
+    },
+    {
+        "id": "cart",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/carts/**"}
+        }],
+        "filters": [],
+        "uri": "lb://cart-service"
+    },
+    {
+        "id": "user",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/users/**", "_genkey_1":"/addresses/**"}
+        }],
+        "filters": [],
+        "uri": "lb://user-service"
+    },
+    {
+        "id": "trade",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/orders/**"}
+        }],
+        "filters": [],
+        "uri": "lb://trade-service"
+    },
+    {
+        "id": "pay",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/pay-orders/**"}
+        }],
+        "filters": [],
+        "uri": "lb://pay-service"
+    }
+]
+14:58:22:340 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=bcf66dd9a5180b33f8cbe2d525022020, Client-RequestTS=1774421902229, exConfigInfo=true, Timestamp=1774421902229}, requestId='null'}, retryTimes = 0, errorMessage = Client not connected, current status:STARTING
+14:58:22:449 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=bcf66dd9a5180b33f8cbe2d525022020, Client-RequestTS=1774421902229, exConfigInfo=true, Timestamp=1774421902229}, requestId='null'}, retryTimes = 1, errorMessage = Client not connected, current status:STARTING
+14:58:22:558 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=bcf66dd9a5180b33f8cbe2d525022020, Client-RequestTS=1774421902229, exConfigInfo=true, Timestamp=1774421902229}, requestId='null'}, retryTimes = 2, errorMessage = Client not connected, current status:STARTING
+14:58:22:913 ERROR 186944 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 11 milliseconds, 180900 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@4012408c[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@69d23296, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@3c3820bb, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@376c7d7d}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run$$$capture(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:58:22:915  INFO 186944 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [5c8468c2-047d-49d8-afc3-3cb47bcd9ef3_config-0] Fail to connect server, after trying 1 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:58:26:133 ERROR 186944 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 6 milliseconds, 788900 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@65b54ddf[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@69d23296, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@3c3820bb, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@376c7d7d}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run$$$capture(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:58:26:150  INFO 186944 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [5c8468c2-047d-49d8-afc3-3cb47bcd9ef3_config-0] Fail to connect server, after trying 2 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:58:27:764 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=81052844df8e93c50c364686f6c77980, Client-RequestTS=1774421907630, exConfigInfo=true, Timestamp=1774421907631}, requestId='null'}, retryTimes = 0, errorMessage = Client not connected, current status:STARTING
+14:58:27:893 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=81052844df8e93c50c364686f6c77980, Client-RequestTS=1774421907630, exConfigInfo=true, Timestamp=1774421907631}, requestId='null'}, retryTimes = 1, errorMessage = Client not connected, current status:STARTING
+14:58:28:039 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=81052844df8e93c50c364686f6c77980, Client-RequestTS=1774421907630, exConfigInfo=true, Timestamp=1774421907631}, requestId='null'}, retryTimes = 2, errorMessage = Client not connected, current status:STARTING
+14:58:29:486 ERROR 186944 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 6 milliseconds, 865400 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@129817ae[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@69d23296, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@3c3820bb, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@376c7d7d}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run$$$capture(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:58:29:491  INFO 186944 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [5c8468c2-047d-49d8-afc3-3cb47bcd9ef3_config-0] Fail to connect server, after trying 3 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:58:32:934 ERROR 186944 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 11 milliseconds, 330700 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@1f732b68[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@69d23296, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@3c3820bb, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@376c7d7d}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run$$$capture(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:58:32:936  INFO 186944 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [5c8468c2-047d-49d8-afc3-3cb47bcd9ef3_config-0] Fail to connect server, after trying 4 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:58:33:241 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=1aa09e25d4e6d2c98194b873578bb5cd, Client-RequestTS=1774421913132, exConfigInfo=true, Timestamp=1774421913132}, requestId='null'}, retryTimes = 0, errorMessage = Client not connected, current status:STARTING
+14:58:33:350 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=1aa09e25d4e6d2c98194b873578bb5cd, Client-RequestTS=1774421913132, exConfigInfo=true, Timestamp=1774421913132}, requestId='null'}, retryTimes = 1, errorMessage = Client not connected, current status:STARTING
+14:58:33:456 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=1aa09e25d4e6d2c98194b873578bb5cd, Client-RequestTS=1774421913132, exConfigInfo=true, Timestamp=1774421913132}, requestId='null'}, retryTimes = 2, errorMessage = Client not connected, current status:STARTING
+14:58:36:457 ERROR 186944 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 9 milliseconds, 844900 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@2edaca7f[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@69d23296, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@3c3820bb, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@376c7d7d}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run$$$capture(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:58:36:459  INFO 186944 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [5c8468c2-047d-49d8-afc3-3cb47bcd9ef3_config-0] Fail to connect server, after trying 5 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:58:38:638 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=6da7fc34de63b42529d5d63503c8d053, Client-RequestTS=1774421918530, exConfigInfo=true, Timestamp=1774421918530}, requestId='null'}, retryTimes = 0, errorMessage = Client not connected, current status:STARTING
+14:58:38:746 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=6da7fc34de63b42529d5d63503c8d053, Client-RequestTS=1774421918530, exConfigInfo=true, Timestamp=1774421918530}, requestId='null'}, retryTimes = 1, errorMessage = Client not connected, current status:STARTING
+14:58:38:855 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=6da7fc34de63b42529d5d63503c8d053, Client-RequestTS=1774421918530, exConfigInfo=true, Timestamp=1774421918530}, requestId='null'}, retryTimes = 2, errorMessage = Client not connected, current status:STARTING
+14:58:40:081 ERROR 186944 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 4 milliseconds, 84200 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@9a2b0b0[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@69d23296, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@3c3820bb, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@376c7d7d}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run$$$capture(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:58:40:083  INFO 186944 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [5c8468c2-047d-49d8-afc3-3cb47bcd9ef3_config-0] Fail to connect server, after trying 6 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:58:43:811 ERROR 186944 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 11 milliseconds, 455100 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@4feb3781[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@69d23296, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@3c3820bb, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@376c7d7d}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run$$$capture(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:58:43:813  INFO 186944 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [5c8468c2-047d-49d8-afc3-3cb47bcd9ef3_config-0] Fail to connect server, after trying 7 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:58:44:025 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=d3b1e6f4b19e97ac8160df95c5c867ca, Client-RequestTS=1774421923917, exConfigInfo=true, Timestamp=1774421923918}, requestId='null'}, retryTimes = 0, errorMessage = Client not connected, current status:STARTING
+14:58:44:135 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=d3b1e6f4b19e97ac8160df95c5c867ca, Client-RequestTS=1774421923917, exConfigInfo=true, Timestamp=1774421923918}, requestId='null'}, retryTimes = 1, errorMessage = Client not connected, current status:STARTING
+14:58:44:243 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=d3b1e6f4b19e97ac8160df95c5c867ca, Client-RequestTS=1774421923917, exConfigInfo=true, Timestamp=1774421923918}, requestId='null'}, retryTimes = 2, errorMessage = Client not connected, current status:STARTING
+14:58:47:626 ERROR 186944 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 4 milliseconds, 13200 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@61eda429[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@69d23296, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@3c3820bb, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@376c7d7d}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run$$$capture(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:58:47:629  INFO 186944 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [5c8468c2-047d-49d8-afc3-3cb47bcd9ef3_config-0] Fail to connect server, after trying 8 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:58:49:429 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=cba11a0a904a07435410c9612919ed63, Client-RequestTS=1774421929320, exConfigInfo=true, Timestamp=1774421929320}, requestId='null'}, retryTimes = 0, errorMessage = Client not connected, current status:STARTING
+14:58:49:536 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=cba11a0a904a07435410c9612919ed63, Client-RequestTS=1774421929320, exConfigInfo=true, Timestamp=1774421929320}, requestId='null'}, retryTimes = 1, errorMessage = Client not connected, current status:STARTING
+14:58:49:566  INFO 186944 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [5c8468c2-047d-49d8-afc3-3cb47bcd9ef3_config-0] Success to connect a server [192.168.42.130:8848], connectionId = 1774421929092_192.168.42.1_51639
+14:58:49:570  INFO 186944 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [5c8468c2-047d-49d8-afc3-3cb47bcd9ef3_config-0] Notify connected event to listeners.
+14:58:49:644 ERROR 186944 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=cba11a0a904a07435410c9612919ed63, Client-RequestTS=1774421929320, exConfigInfo=true, Timestamp=1774421929320}, requestId='null'}, retryTimes = 2, errorMessage = Client not connected, current status:STARTING
+14:58:49:655  INFO 186944 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [5c8468c2-047d-49d8-afc3-3cb47bcd9ef3_config-0] Server check success, currentServer is 192.168.42.130:8848 
+14:58:58:986  INFO 167260 --- [main] com.hmall.gateway.GatewayApplication     : The following 1 profile is active: "dev"
+14:59:00:459 ERROR 167260 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 7 milliseconds, 79100 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@7f64d1fc[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@6c0e13b7, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@22eaa86e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@561b7d53}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:59:00:796  INFO 167260 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=d6b8e795-c68a-3a7e-8ac5-175cf2d99463
+14:59:00:995  INFO 167260 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:59:00:997  INFO 167260 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:59:01:001  INFO 167260 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+14:59:01:607 ERROR 167260 --- [main] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=cc67674a8427303bb004d69e4024943a, Client-RequestTS=1774421941499, exConfigInfo=true, notify=false, Timestamp=1774421941500}, requestId='null'}, retryTimes = 0, errorMessage = Client not connected, current status:STARTING
+14:59:01:713 ERROR 167260 --- [main] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=cc67674a8427303bb004d69e4024943a, Client-RequestTS=1774421941499, exConfigInfo=true, notify=false, Timestamp=1774421941500}, requestId='null'}, retryTimes = 1, errorMessage = Client not connected, current status:STARTING
+14:59:01:823 ERROR 167260 --- [main] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=cc67674a8427303bb004d69e4024943a, Client-RequestTS=1774421941499, exConfigInfo=true, notify=false, Timestamp=1774421941500}, requestId='null'}, retryTimes = 2, errorMessage = Client not connected, current status:STARTING
+14:59:01:851 DEBUG 167260 --- [main] c.h.g.config.routers.DynamicRouteLoader  : 监听到路由配置信息:[
+    {
+        "id": "item",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/items/**", "_genkey_1":"/search/**"}
+        }],
+        "filters": [],
+        "uri": "lb://item-service"
+    },
+    {
+        "id": "cart",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/carts/**"}
+        }],
+        "filters": [],
+        "uri": "lb://cart-service"
+    },
+    {
+        "id": "user",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/users/**", "_genkey_1":"/addresses/**"}
+        }],
+        "filters": [],
+        "uri": "lb://user-service"
+    },
+    {
+        "id": "trade",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/orders/**"}
+        }],
+        "filters": [],
+        "uri": "lb://trade-service"
+    },
+    {
+        "id": "pay",
+        "predicates": [{
+            "name": "Path",
+            "args": {"_genkey_0":"/pay-orders/**"}
+        }],
+        "filters": [],
+        "uri": "lb://pay-service"
+    }
+]
+14:59:01:963 ERROR 167260 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=3da320db6784ef987cbd0bd7885b8d20, Client-RequestTS=1774421941855, exConfigInfo=true, Timestamp=1774421941855}, requestId='null'}, retryTimes = 0, errorMessage = Client not connected, current status:STARTING
+14:59:02:070 ERROR 167260 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=3da320db6784ef987cbd0bd7885b8d20, Client-RequestTS=1774421941855, exConfigInfo=true, Timestamp=1774421941855}, requestId='null'}, retryTimes = 1, errorMessage = Client not connected, current status:STARTING
+14:59:02:178 ERROR 167260 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=3da320db6784ef987cbd0bd7885b8d20, Client-RequestTS=1774421941855, exConfigInfo=true, Timestamp=1774421941855}, requestId='null'}, retryTimes = 2, errorMessage = Client not connected, current status:STARTING
+14:59:03:595 ERROR 167260 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 2 milliseconds, 525700 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@6541e2de[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@6c0e13b7, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@22eaa86e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@561b7d53}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:59:03:597  INFO 167260 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [ade75ca3-be15-440f-8e8a-b7d92a048ca0_config-0] Fail to connect server, after trying 1 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:59:06:819 ERROR 167260 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 4 milliseconds, 231100 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@2987805f[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@6c0e13b7, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@22eaa86e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@561b7d53}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:59:06:820  INFO 167260 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [ade75ca3-be15-440f-8e8a-b7d92a048ca0_config-0] Fail to connect server, after trying 2 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:59:07:358 ERROR 167260 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=7cad442b2fb63086ea0749421c65e85b, Client-RequestTS=1774421947249, exConfigInfo=true, Timestamp=1774421947249}, requestId='null'}, retryTimes = 0, errorMessage = Client not connected, current status:STARTING
+14:59:07:467 ERROR 167260 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=7cad442b2fb63086ea0749421c65e85b, Client-RequestTS=1774421947249, exConfigInfo=true, Timestamp=1774421947249}, requestId='null'}, retryTimes = 1, errorMessage = Client not connected, current status:STARTING
+14:59:07:576 ERROR 167260 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=7cad442b2fb63086ea0749421c65e85b, Client-RequestTS=1774421947249, exConfigInfo=true, Timestamp=1774421947249}, requestId='null'}, retryTimes = 2, errorMessage = Client not connected, current status:STARTING
+14:59:10:149 ERROR 167260 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 15 milliseconds, 830600 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@7737559c[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@6c0e13b7, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@22eaa86e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@561b7d53}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:59:10:156  INFO 167260 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [ade75ca3-be15-440f-8e8a-b7d92a048ca0_config-0] Fail to connect server, after trying 3 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:59:12:762 ERROR 167260 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=99b9cbf4146859609800fc962371e8fd, Client-RequestTS=1774421952654, exConfigInfo=true, Timestamp=1774421952654}, requestId='null'}, retryTimes = 0, errorMessage = Client not connected, current status:STARTING
+14:59:12:870 ERROR 167260 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=99b9cbf4146859609800fc962371e8fd, Client-RequestTS=1774421952654, exConfigInfo=true, Timestamp=1774421952654}, requestId='null'}, retryTimes = 1, errorMessage = Client not connected, current status:STARTING
+14:59:12:979 ERROR 167260 --- [com.alibaba.nacos.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request = ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=99b9cbf4146859609800fc962371e8fd, Client-RequestTS=1774421952654, exConfigInfo=true, Timestamp=1774421952654}, requestId='null'}, retryTimes = 2, errorMessage = Client not connected, current status:STARTING
+14:59:13:574 ERROR 167260 --- [com.alibaba.nacos.client.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.42.130 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 4 milliseconds, 115700 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@afecce9[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@6c0e13b7, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@22eaa86e, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@561b7d53}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:148) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:264) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:522) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$2(RpcClient.java:370) ~[nacos-client-2.0.4.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+14:59:13:576  INFO 167260 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [ade75ca3-be15-440f-8e8a-b7d92a048ca0_config-0] Fail to connect server, after trying 4 times, last try server is {serverIp = '192.168.42.130', server main port = 8848}, error = unknown
+14:59:16:432  INFO 186944 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+14:59:16:433  INFO 186944 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+14:59:16:433  INFO 186944 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+14:59:16:434  INFO 186944 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+14:59:16:434  INFO 186944 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+14:59:16:434  INFO 186944 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+14:59:16:435  INFO 186944 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+14:59:16:436  INFO 186944 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+14:59:16:436  INFO 186944 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+14:59:16:437  INFO 186944 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+14:59:16:437  INFO 186944 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+14:59:16:438  INFO 186944 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+14:59:16:439  INFO 186944 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+14:59:16:439  INFO 186944 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+14:59:16:609  INFO 167260 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [ade75ca3-be15-440f-8e8a-b7d92a048ca0_config-0] Success to connect a server [192.168.42.130:8848], connectionId = 1774421955945_192.168.42.1_52864
+14:59:16:616  INFO 167260 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [ade75ca3-be15-440f-8e8a-b7d92a048ca0_config-0] Notify connected event to listeners.
+14:59:37:295  INFO 186944 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of afb6aad7-129c-43ff-adbb-c38afafc99e7
+14:59:37:295  INFO 186944 --- [main] com.alibaba.nacos.common.remote.client   : [afb6aad7-129c-43ff-adbb-c38afafc99e7] RpcClient init label, labels = {module=naming, source=sdk}
+14:59:37:300  INFO 186944 --- [main] com.alibaba.nacos.common.remote.client   : [afb6aad7-129c-43ff-adbb-c38afafc99e7] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:59:37:301  INFO 186944 --- [main] com.alibaba.nacos.common.remote.client   : [afb6aad7-129c-43ff-adbb-c38afafc99e7] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:59:37:302  INFO 186944 --- [main] com.alibaba.nacos.common.remote.client   : [afb6aad7-129c-43ff-adbb-c38afafc99e7] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:59:37:303  INFO 186944 --- [main] com.alibaba.nacos.common.remote.client   : [afb6aad7-129c-43ff-adbb-c38afafc99e7] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:59:37:470  INFO 186944 --- [main] com.alibaba.nacos.common.remote.client   : [afb6aad7-129c-43ff-adbb-c38afafc99e7] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774421977327_192.168.42.1_53716
+14:59:37:471  INFO 186944 --- [main] com.alibaba.nacos.common.remote.client   : [afb6aad7-129c-43ff-adbb-c38afafc99e7] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:59:37:471  INFO 186944 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [afb6aad7-129c-43ff-adbb-c38afafc99e7] Notify connected event to listeners.
+14:59:37:471  INFO 186944 --- [main] com.alibaba.nacos.common.remote.client   : [afb6aad7-129c-43ff-adbb-c38afafc99e7] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$466/0x00000008403bb440
+14:59:38:112  INFO 186944 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [afb6aad7-129c-43ff-adbb-c38afafc99e7] Receive server push request, request = NotifySubscriberRequest, requestId = 653
+14:59:38:119  INFO 186944 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [afb6aad7-129c-43ff-adbb-c38afafc99e7] Ack server push request, request = NotifySubscriberRequest, requestId = 653
+14:59:41:543  INFO 167260 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+14:59:41:544  INFO 167260 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+14:59:41:545  INFO 167260 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+14:59:41:545  INFO 167260 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+14:59:41:546  INFO 167260 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+14:59:41:546  INFO 167260 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+14:59:41:547  INFO 167260 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+14:59:41:547  INFO 167260 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+14:59:41:547  INFO 167260 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+14:59:41:548  INFO 167260 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+14:59:41:548  INFO 167260 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+14:59:41:548  INFO 167260 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+14:59:41:552  INFO 167260 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+14:59:41:552  INFO 167260 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+14:59:49:725  INFO 186944 --- [main] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8080
+14:59:57:622  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 789be456-176a-4883-b643-3ee13f3600da
+14:59:57:623  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [789be456-176a-4883-b643-3ee13f3600da] RpcClient init label, labels = {module=naming, source=sdk}
+14:59:57:627  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [789be456-176a-4883-b643-3ee13f3600da] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:59:57:627  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [789be456-176a-4883-b643-3ee13f3600da] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:59:57:629  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [789be456-176a-4883-b643-3ee13f3600da] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:59:57:630  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [789be456-176a-4883-b643-3ee13f3600da] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+14:59:57:790  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [789be456-176a-4883-b643-3ee13f3600da] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774421997651_192.168.42.1_57813
+14:59:57:790  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [789be456-176a-4883-b643-3ee13f3600da] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:59:57:790  INFO 167260 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [789be456-176a-4883-b643-3ee13f3600da] Notify connected event to listeners.
+14:59:57:791  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [789be456-176a-4883-b643-3ee13f3600da] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$466/0x000000084035b440
+14:59:58:385  INFO 167260 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [789be456-176a-4883-b643-3ee13f3600da] Receive server push request, request = NotifySubscriberRequest, requestId = 655
+14:59:58:392  INFO 167260 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [789be456-176a-4883-b643-3ee13f3600da] Ack server push request, request = NotifySubscriberRequest, requestId = 655
+15:00:09:008  WARN 167260 --- [main] onfigReactiveWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8080 is already in use
+15:00:09:356  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+15:00:09:357  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@11dbcb3b[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+15:00:09:357  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : Close current connection 1774421997651_192.168.42.1_57813
+15:00:09:358  INFO 167260 --- [main] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@4aa517c3[Running, pool size = 2, active threads = 0, queued tasks = 0, completed tasks = 8]
+15:00:09:365  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 5e0a05d9-7b7b-4972-84e5-73c699870039
+15:00:09:365  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [5e0a05d9-7b7b-4972-84e5-73c699870039] RpcClient init label, labels = {module=naming, source=sdk}
+15:00:09:367  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [5e0a05d9-7b7b-4972-84e5-73c699870039] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+15:00:09:368  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [5e0a05d9-7b7b-4972-84e5-73c699870039] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+15:00:09:369  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [5e0a05d9-7b7b-4972-84e5-73c699870039] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+15:00:09:370  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [5e0a05d9-7b7b-4972-84e5-73c699870039] Try to connect to server on start up, server: {serverIp = '192.168.42.130', server main port = 8848}
+15:00:09:374  INFO 167260 --- [grpc-nio-worker-ELG-1-20] c.a.n.s.i.g.i.AbstractClientStream       : Received trailers on closed stream:
+ Metadata()
+ {2}
+15:00:09:545  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [5e0a05d9-7b7b-4972-84e5-73c699870039] Success to connect to server [192.168.42.130:8848] on start up, connectionId = 1774422009399_192.168.42.1_56239
+15:00:09:546  INFO 167260 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [5e0a05d9-7b7b-4972-84e5-73c699870039] Notify connected event to listeners.
+15:00:09:546  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [5e0a05d9-7b7b-4972-84e5-73c699870039] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+15:00:09:546  INFO 167260 --- [main] com.alibaba.nacos.common.remote.client   : [5e0a05d9-7b7b-4972-84e5-73c699870039] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$466/0x000000084035b440
+15:00:11:717  INFO 167260 --- [main] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+15:00:11:812 ERROR 167260 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+15:00:12:659  WARN 167260 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+15:00:12:660  WARN 167260 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+15:00:12:661  WARN 167260 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+15:00:12:663  WARN 167260 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+15:00:22:162  INFO 186944 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP gateway-service 192.168.42.1:8080 register finished
+15:00:22:246  INFO 186944 --- [main] com.hmall.gateway.GatewayApplication     : Started GatewayApplication in 171.278 seconds (JVM running for 183.637)
+15:00:22:269  INFO 186944 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway-service-dev.yaml, group=DEFAULT_GROUP
+15:00:22:274  INFO 186944 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway-service, group=DEFAULT_GROUP
+15:00:22:277  INFO 186944 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway-service.yaml, group=DEFAULT_GROUP
+15:00:22:729  INFO 186944 --- [nacos-grpc-client-executor-15] com.alibaba.nacos.common.remote.client   : [afb6aad7-129c-43ff-adbb-c38afafc99e7] Receive server push request, request = NotifySubscriberRequest, requestId = 656
+15:00:22:748  INFO 186944 --- [nacos-grpc-client-executor-15] com.alibaba.nacos.common.remote.client   : [afb6aad7-129c-43ff-adbb-c38afafc99e7] Ack server push request, request = NotifySubscriberRequest, requestId = 656
+15:00:28:490  WARN 186944 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+15:00:28:490  WARN 186944 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+15:00:28:491  WARN 186944 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+15:00:28:494  WARN 186944 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+15:00:28:584  INFO 186944 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+15:00:28:609  INFO 186944 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+15:00:28:965  INFO 186944 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+15:00:28:966  INFO 186944 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@250413e9[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+15:00:28:966  INFO 186944 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1774421977327_192.168.42.1_53716
+15:00:28:967  INFO 186944 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@1c984024[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 18]
